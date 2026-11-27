@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <!-- El vídeo empieza a cargarse cuanto antes -->
-  <link rel="preload" as="image" href="https://images.pexels.com/videos/37895474/pexels-photo-37895474.jpeg?auto=compress&w=1080" />
+  <link rel="preload" as="image" href="https://images.pexels.com/videos/37895475/pexels-photo-37895475.jpeg?auto=compress&w=1920" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
@@ -28,8 +28,8 @@
     <nav class="main-nav" aria-label="Principal">
       <a href="/" class="is-active">Inicio</a>
       <a href="#proyectos">Proyectos</a>
-      <a href="/nosotros">Nosotros</a>
-      <a href="#metodo">Método</a>
+      <a href="/nosotros">Identidad</a>
+      <a href="#filosofia">Filosofía</a>
     </nav>
 
     <div class="header-actions">
@@ -46,8 +46,8 @@
     <nav>
       <a href="/">Inicio</a>
       <a href="#proyectos">Proyectos</a>
-      <a href="/nosotros">Nosotros</a>
-      <a href="#metodo">Método</a>
+      <a href="/nosotros">Identidad</a>
+      <a href="#filosofia">Filosofía</a>
       <a href="#adquisiciones">Adquisiciones</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -58,33 +58,18 @@
   <main>
 
     <!-- ============ 1. VÍDEO ============
-         Vídeo: Casa Gallardo (Plaza de España, Madrid), de Paul Bredt en Pexels (licencia libre).
-         Vídeo vertical: en ordenador ocupa una columna a la derecha; en móvil, toda la pantalla. -->
+         Vídeo: Casa de la Villa (Plaza de la Villa, Madrid), de Paul Bredt en Pexels (licencia libre).
+         Pantalla completa, sin texto, con velo oscuro, en bucle. -->
     <section class="video-hero">
-      <div class="video-hero__frame">
-        <video class="video-hero__media"
-               autoplay muted playsinline preload="auto"
-               poster="https://images.pexels.com/videos/37895474/pexels-photo-37895474.jpeg?auto=compress&w=1080"
-               data-src-hd="https://videos.pexels.com/video-files/37895474/16078229_1080_1920_30fps.mp4"
-               data-src-sd="https://videos.pexels.com/video-files/37895474/16078228_720_1280_30fps.mp4"
-               data-loop-end="11.2"
-               data-rate="0.85"
-               aria-hidden="true"></video>
-        <span class="video-hero__cornice" aria-hidden="true"></span>
-      </div>
-
-      <div class="video-hero__text">
-        <p class="eyebrow reveal">Boutique de inversión inmobiliaria · Madrid</p>
-        <h1 class="reveal">Edificios con historia,<br /><em>patrimonio con futuro</em></h1>
-        <p class="video-hero__lead reveal">Compramos y rehabilitamos edificios singulares en los barrios
-          más consolidados de Madrid, con la paciencia de quien restaura y el rigor de quien invierte.</p>
-        <div class="video-hero__ctas reveal">
-          <a href="/nosotros" class="btn btn-brass">Conócenos</a>
-          <a href="#proyectos" class="btn btn-line">Ver proyectos</a>
-        </div>
-      </div>
-
-      <a href="#cifras" class="scroll-cue" aria-label="Bajar a la siguiente sección"><span></span></a>
+      <video class="video-hero__media"
+             autoplay muted playsinline preload="auto"
+             poster="https://images.pexels.com/videos/37895475/pexels-photo-37895475.jpeg?auto=compress&w=1920"
+             data-src-hd="https://videos.pexels.com/video-files/37895475/16078275_1920_1080_30fps.mp4"
+             data-src-sd="https://videos.pexels.com/video-files/37895475/16078274_1280_720_30fps.mp4"
+             data-loop-end="16.8"
+             data-rate="1"
+             aria-hidden="true"></video>
+      <div class="video-hero__overlay"></div>
     </section>
 
     <!-- ============ 2. CIFRAS ============
@@ -107,11 +92,11 @@
       </div>
     </section>
 
-    <!-- ============ 3. NOSOTROS ============ -->
+    <!-- ============ 3. IDENTIDAD ============ -->
     <section class="split-band">
       <div class="split-band__img" style="background-image:url('https://images.unsplash.com/photo-1673906503497-4dea1263a89c?w=1600&q=80&auto=format&fit=crop')"></div>
       <div class="split-band__content reveal">
-        <h2 class="section-title light">NOSOTROS</h2>
+        <h2 class="section-title light">IDENTIDAD</h2>
         <p class="eyebrow">Boutique de inversión inmobiliaria</p>
         <p>Seleccionamos edificios con carácter y los gestionamos con un enfoque artesanal,
           para que lo excepcional se convierta en patrimonio.</p>
@@ -119,16 +104,16 @@
       </div>
     </section>
 
-    <!-- ============ 4. MÉTODO ============ -->
-    <section class="full-band" id="metodo">
+    <!-- ============ 4. FILOSOFÍA ============ -->
+    <section class="full-band" id="filosofia">
       <div class="full-band__bg" style="background-image:url('https://images.unsplash.com/photo-1630701052108-5601f06df085?w=2400&q=80&auto=format&fit=crop')"></div>
       <div class="full-band__overlay"></div>
       <div class="full-band__content reveal">
-        <h2 class="section-title light">MÉTODO</h2>
+        <h2 class="section-title light">FILOSOFÍA</h2>
         <p class="eyebrow">Invertir con criterio</p>
         <p>Cada operación empieza por el edificio: su historia, su estructura y su barrio.
           Sumamos análisis financiero riguroso y oficio en la rehabilitación para crear valor que perdure.</p>
-        <a href="/nosotros" class="btn btn-brass">Descubre cómo trabajamos</a>
+        <a href="/nosotros" class="btn btn-brass">Descubre nuestra filosofía</a>
       </div>
     </section>
 
@@ -192,12 +177,12 @@
       </div>
     </section>
 
-    <!-- ============ 7. SOSTENIBILIDAD ============ -->
+    <!-- ============ 7. COMPROMISO ESG ============ -->
     <section class="full-band" id="sostenibilidad">
       <div class="full-band__bg" style="background-image:url('https://images.unsplash.com/photo-1783121613003-0f150b044e3f?w=2400&q=80&auto=format&fit=crop')"></div>
       <div class="full-band__overlay"></div>
       <div class="full-band__content reveal">
-        <h2 class="section-title light">SOSTENIBILIDAD</h2>
+        <h2 class="section-title light">COMPROMISO ESG</h2>
         <p class="eyebrow">Rehabilitar también es cuidar la ciudad</p>
         <p>Recuperar un edificio existente evita construir de nuevo. Integramos criterios ambientales,
           sociales y de buen gobierno en cada decisión de inversión.</p>
@@ -217,8 +202,8 @@
       <ul class="footer-links strong">
         <li><a href="/">Inicio</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="/nosotros">Nosotros</a></li>
-        <li><a href="#metodo">Método</a></li>
+        <li><a href="/nosotros">Identidad</a></li>
+        <li><a href="#filosofia">Filosofía</a></li>
       </ul>
       <ul class="footer-links">
         <li><a href="#">Aviso legal</a></li>

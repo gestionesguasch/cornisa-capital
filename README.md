@@ -57,11 +57,11 @@ git push -u origin main
 
 ## Vídeo de portada
 
-- Fuente: Casa Gallardo (Plaza de España, Madrid), vídeo de Paul Bredt en Pexels (licencia libre, uso comercial permitido).
-- Es un vídeo vertical: en ordenador ocupa una columna a la derecha con el titular a la izquierda; en móvil ocupa toda la pantalla.
-- Se carga desde el servidor de Pexels (1080×1920 en pantallas grandes o retina, 720×1280 en el resto).
-- Se reproduce en bucle a velocidad 0,85 (`data-rate`) con un fundido en cada vuelta (`data-loop-end`).
-- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, vertical) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
+- Igual que en la referencia: vídeo a pantalla completa, sin texto, con un velo azul oscuro.
+- Fuente: Casa de la Villa (Plaza de la Villa, Madrid), vídeo de Paul Bredt en Pexels (licencia libre, uso comercial permitido).
+- Se carga desde el servidor de Pexels (1920×1080 en pantallas grandes o retina, 1280×720 en el resto) y se repite en bucle con un fundido.
+- Oscuridad del velo: `.video-hero__overlay` en `assets/css/styles.css` (ahora 0.55).
+- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, horizontal) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
 
 ## Marca
 
