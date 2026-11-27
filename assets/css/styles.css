@@ -1,12 +1,12 @@
 /* =========================================================
    Cornisa Capital — estilos
-   Paleta (azul marino + terracota) y tipografías en variables: cámbialas aquí.
+   Paleta (azul corporativo + azul acero) y tipografías en variables: cámbialas aquí.
    ========================================================= */
 :root {
-  --navy: #0a1430;
-  --navy-2: #13204a;
-  --accent: #b9532f;      /* terracota: ladrillo madrileño */
-  --accent-dark: #9f4426;
+  --navy: #06102a;        /* azul corporativo muy oscuro */
+  --navy-2: #0f1d44;
+  --accent: #2f6db5;      /* azul acero */
+  --accent-dark: #255a98;
   --ink: #0d0d0d;
   --ink-2: #1a1a1a;
   --bone: #ebe8e3;
@@ -320,7 +320,7 @@ a { color: inherit; text-decoration: none; }
   height: 100svh;
   min-height: 560px;
   overflow: hidden;
-  background: #0a1430;
+  background: #06102a;
 }
 .video-hero__media {
   position: absolute; inset: 0;
@@ -331,7 +331,7 @@ a { color: inherit; text-decoration: none; }
 .video-hero__media.is-fading { opacity: 0; }
 .video-hero__overlay {
   position: absolute; inset: 0;
-  background: rgba(8, 14, 34, .55);
+  background: rgba(6, 16, 42, .58);
 }
 
 /* Secuencia tipo vídeo: 3 planos de 7 s con movimiento de cámara y fundido de 1,5 s */
