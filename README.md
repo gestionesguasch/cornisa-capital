@@ -53,7 +53,7 @@ git push -u origin main
 - Dirección, teléfono, email y número de WhatsApp (pie de página y botón flotante).
 - Razón social y datos de registro (pie de página).
 - Fotos: ahora se cargan desde Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas en `index.html`.
-- Colores: variables `--navy` y `--brass` en `assets/css/styles.css`.
+- Colores: variables `--navy` y `--accent` en `assets/css/styles.css`.
 
 ## Vídeo de portada
 
@@ -67,6 +67,6 @@ git push -u origin main
 
 ## Marca
 
-- Azul marino `#131E45` · Latón `#C29A5B`
+- Azul marino `#0A1430` · Terracota `#B9532F` (el ladrillo madrileño)
 - Titulares: Baskervville · Texto y logotipo: Jost (Google Fonts)
-- El símbolo es una "C" coronada por una cornisa.
+- El símbolo es una "C" coronada por una cornisa de color terracota.
