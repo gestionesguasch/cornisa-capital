@@ -1,17 +1,18 @@
 # Cornisa Capital — web
 
 Web estática (HTML + CSS + JS, sin dependencias) de **Cornisa Capital**, boutique de inversión inmobiliaria en Madrid.
-Página actual: **Nosotros** (`/` y `/nosotros`).
+Páginas: **Inicio** (`/`, con vídeo de portada) y **Nosotros** (`/nosotros`).
 
 ## Estructura
 
 ```
 cornisa-capital/
-├── index.html            ← página "Nosotros"
-├── vercel.json           ← URLs limpias (/nosotros)
+├── index.html            ← Inicio (vídeo, cifras, proyectos…)
+├── nosotros.html         ← Nosotros
+├── vercel.json           ← URLs limpias (/nosotros sin .html)
 ├── assets/
 │   ├── css/styles.css    ← colores y tipografías en :root
-│   ├── js/main.js        ← cabecera al hacer scroll, menú, animaciones
+│   ├── js/main.js        ← cabecera, menú, animaciones, vídeo, contadores, carrusel
 │   └── brand/            ← logos en SVG (vectoriales) y PNG
 └── README.md
 ```
@@ -47,10 +48,19 @@ git push -u origin main
 
 ## Qué personalizar antes de publicar
 
+- **Cifras de la home** (120 MM €, 14 edificios, 32k m²): son de ejemplo. Cámbialas en `index.html` (atributo `data-to`) o borra la sección.
+- **Proyectos de la home**: nombres, barrios y fotos de ejemplo.
 - Dirección, teléfono, email y número de WhatsApp (pie de página y botón flotante).
 - Razón social y datos de registro (pie de página).
 - Fotos: ahora se cargan desde Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas en `index.html`.
 - Colores: variables `--navy` y `--brass` en `assets/css/styles.css`.
+
+## Vídeo de portada
+
+- Fuente: "Evening Skyline in Downtown Madrid", de TecniDrone System en Pexels (licencia libre, uso comercial permitido).
+- Se carga desde el servidor de Pexels: 1920×1080 en pantallas grandes y 1280×720 en el resto.
+- Solo se reproduce el tramo de la fachada clásica (segundos 0–9) a cámara lenta (`data-rate="0.7"`) y con un fundido en cada vuelta. Ajusta `data-loop-end` y `data-rate` en `index.html`.
+- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
 
 ## Marca
 
