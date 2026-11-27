@@ -313,43 +313,69 @@ a { color: inherit; text-decoration: none; }
   margin: 0 0 22px;
 }
 
-/* ---------- Vídeo de portada ---------- */
+/* ---------- Vídeo de portada (vídeo vertical en columna) ---------- */
 .video-hero {
+  --frame-w: min(44vw, calc(100svh * 0.62));
   position: relative;
   height: 100vh;
   height: 100svh;
-  min-height: 560px;
+  min-height: 640px;
   overflow: hidden;
-  background: #0f1830 center / cover no-repeat;
+  color: var(--white);
+  background:
+    radial-gradient(ellipse 70% 80% at 18% 30%, rgba(52, 72, 140, .45), transparent 70%),
+    linear-gradient(160deg, #16224d 0%, #0e1634 100%);
+}
+.video-hero__frame {
+  position: absolute; top: 0; right: 0; bottom: 0;
+  width: var(--frame-w);
+  background: #0e1634;
 }
 .video-hero__media {
   position: absolute; inset: 0;
   width: 100%; height: 100%;
   object-fit: cover;
+  object-position: 50% 45%;
   transition: opacity 0.9s ease;
 }
 .video-hero__media.is-fading { opacity: 0; }
-.video-hero__overlay {
-  position: absolute; inset: 0;
-  background:
-    linear-gradient(180deg, rgba(8, 14, 32, .55) 0%, rgba(8, 14, 32, .15) 30%, rgba(8, 14, 32, .25) 70%, rgba(8, 14, 32, .7) 100%);
+/* Remate de latón sobre el vídeo: la "cornisa" del logo */
+.video-hero__cornice {
+  position: absolute; top: 0; left: -32px; right: 0;
+  height: 12px;
+  background: var(--brass);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 8px 100%);
 }
-.video-hero__caption {
+.video-hero__text {
   position: absolute;
   left: var(--pad-x);
-  bottom: 56px;
-  display: flex; align-items: center; gap: 14px;
-  color: var(--white);
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  right: calc(var(--frame-w) + clamp(40px, 6vw, 110px));
+  top: 50%;
+  transform: translateY(-46%);
+  max-width: 640px;
 }
-.video-hero__caption .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--brass); }
+.video-hero__text .eyebrow { color: var(--brass); margin-bottom: 26px; }
+.video-hero__text h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(40px, 4.7vw, 76px);
+  line-height: 1.07;
+  letter-spacing: 0.005em;
+  margin: 0 0 28px;
+  text-wrap: balance;
+}
+.video-hero__text h1 em { font-style: italic; }
+.video-hero__lead {
+  font-size: 17px; line-height: 1.65; font-weight: 300;
+  max-width: 480px; margin: 0 0 40px; opacity: .9;
+}
+.video-hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+.btn-line { border: 1px solid rgba(255, 255, 255, .7); color: var(--white); padding: 13px 29px; }
+.btn-line:hover { background: rgba(255, 255, 255, .1); }
 .scroll-cue {
-  position: absolute; left: 50%; bottom: 36px;
-  width: 26px; height: 42px; margin-left: -13px;
-  border: 1.5px solid rgba(255, 255, 255, .8);
+  position: absolute; left: var(--pad-x); bottom: 36px;
+  width: 26px; height: 42px;
+  border: 1.5px solid rgba(255, 255, 255, .7);
   border-radius: 14px;
 }
 .scroll-cue span {
@@ -524,7 +550,18 @@ a { color: inherit; text-decoration: none; }
   .cards { grid-template-columns: 1fr; gap: 60px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 
-  .video-hero__caption { left: 0; right: 0; justify-content: center; bottom: 96px; font-size: 11px; letter-spacing: 0.1em; gap: 10px; }
+  .video-hero { --frame-w: 100%; }
+  .video-hero__cornice { display: none; }
+  .video-hero__frame::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(8, 14, 32, .45) 0%, rgba(8, 14, 32, 0) 22%, rgba(8, 14, 32, .2) 45%, rgba(8, 14, 32, .88) 100%);
+  }
+  .video-hero__text { left: var(--pad-x); right: var(--pad-x); top: auto; bottom: 64px; transform: none; text-shadow: 0 1px 14px rgba(0, 0, 0, .4); }
+  .video-hero__text .eyebrow { font-size: 11px; margin-bottom: 16px; }
+  .video-hero__lead { display: none; }
+  .video-hero__text h1 { font-size: 38px; margin-bottom: 26px; }
+  .video-hero__ctas .btn { padding: 12px 22px; }
+  .scroll-cue { display: none; }
   .eyebrow { font-size: 13px; }
   .stats { grid-template-columns: 1fr; gap: 56px; }
   .split-band__img { width: 100%; opacity: .28; -webkit-mask-image: none; mask-image: none; }
@@ -532,6 +569,8 @@ a { color: inherit; text-decoration: none; }
   .carousel__btn { display: none; }
 }
 @media (min-width: 761px) and (max-width: 1100px) {
+  .video-hero { --frame-w: 46vw; }
+  .video-hero__lead { font-size: 16px; }
   .carousel__track { grid-auto-columns: calc((100% - 20px) / 2); }
   .carousel__btn { top: calc((50vw - 10px) * 0.75 / 2); }
 }
