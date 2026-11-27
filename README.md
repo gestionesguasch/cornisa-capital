@@ -67,6 +67,6 @@ git push -u origin main
 
 ## Marca
 
-- Azul marino `#0A1430` · Terracota `#B9532F` (el ladrillo madrileño)
+- Azul corporativo `#06102A` · Azul acero `#2F6DB5` (acento: botones y cornisa del logo)
 - Titulares: Baskervville · Texto y logotipo: Jost (Google Fonts)
-- El símbolo es una "C" coronada por una cornisa de color terracota.
+- El símbolo es una "C" coronada por una cornisa en azul acero.
