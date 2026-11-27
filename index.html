@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <!-- El vídeo empieza a cargarse cuanto antes -->
-  <link rel="preload" as="image" href="https://images.pexels.com/videos/35429021/pexels-photo-35429021.jpeg?auto=compress&w=1920" />
+  <link rel="preload" as="image" href="https://images.pexels.com/videos/37895474/pexels-photo-37895474.jpeg?auto=compress&w=1080" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
@@ -58,23 +58,32 @@
   <main>
 
     <!-- ============ 1. VÍDEO ============
-         Vídeo: "Evening Skyline in Downtown Madrid", TecniDrone System (Pexels, licencia libre).
-         Solo se reproduce el tramo inicial (fachada clásica) en bucle: ver data-loop-end. -->
+         Vídeo: Casa Gallardo (Plaza de España, Madrid), de Paul Bredt en Pexels (licencia libre).
+         Vídeo vertical: en ordenador ocupa una columna a la derecha; en móvil, toda la pantalla. -->
     <section class="video-hero">
-      <video class="video-hero__media"
-             autoplay muted playsinline preload="auto"
-             poster="https://images.pexels.com/videos/35429021/pexels-photo-35429021.jpeg?auto=compress&w=1920"
-             data-src-hd="https://videos.pexels.com/video-files/35429021/15011012_1920_1080_30fps.mp4"
-             data-src-sd="https://videos.pexels.com/video-files/35429021/15011011_1280_720_30fps.mp4"
-             data-loop-end="9"
-             data-rate="0.7"
-             aria-hidden="true"></video>
-      <div class="video-hero__overlay"></div>
-      <div class="video-hero__caption reveal">
-        <span>Boutique de inversión inmobiliaria</span>
-        <span class="dot" aria-hidden="true"></span>
-        <span>Madrid</span>
+      <div class="video-hero__frame">
+        <video class="video-hero__media"
+               autoplay muted playsinline preload="auto"
+               poster="https://images.pexels.com/videos/37895474/pexels-photo-37895474.jpeg?auto=compress&w=1080"
+               data-src-hd="https://videos.pexels.com/video-files/37895474/16078229_1080_1920_30fps.mp4"
+               data-src-sd="https://videos.pexels.com/video-files/37895474/16078228_720_1280_30fps.mp4"
+               data-loop-end="11.2"
+               data-rate="0.85"
+               aria-hidden="true"></video>
+        <span class="video-hero__cornice" aria-hidden="true"></span>
       </div>
+
+      <div class="video-hero__text">
+        <p class="eyebrow reveal">Boutique de inversión inmobiliaria · Madrid</p>
+        <h1 class="reveal">Edificios con historia,<br /><em>patrimonio con futuro</em></h1>
+        <p class="video-hero__lead reveal">Compramos y rehabilitamos edificios singulares en los barrios
+          más consolidados de Madrid, con la paciencia de quien restaura y el rigor de quien invierte.</p>
+        <div class="video-hero__ctas reveal">
+          <a href="/nosotros" class="btn btn-brass">Conócenos</a>
+          <a href="#proyectos" class="btn btn-line">Ver proyectos</a>
+        </div>
+      </div>
+
       <a href="#cifras" class="scroll-cue" aria-label="Bajar a la siguiente sección"><span></span></a>
     </section>
 

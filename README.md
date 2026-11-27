@@ -57,10 +57,11 @@ git push -u origin main
 
 ## Vídeo de portada
 
-- Fuente: "Evening Skyline in Downtown Madrid", de TecniDrone System en Pexels (licencia libre, uso comercial permitido).
-- Se carga desde el servidor de Pexels: 1920×1080 en pantallas grandes y 1280×720 en el resto.
-- Solo se reproduce el tramo de la fachada clásica (segundos 0–9) a cámara lenta (`data-rate="0.7"`) y con un fundido en cada vuelta. Ajusta `data-loop-end` y `data-rate` en `index.html`.
-- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
+- Fuente: Casa Gallardo (Plaza de España, Madrid), vídeo de Paul Bredt en Pexels (licencia libre, uso comercial permitido).
+- Es un vídeo vertical: en ordenador ocupa una columna a la derecha con el titular a la izquierda; en móvil ocupa toda la pantalla.
+- Se carga desde el servidor de Pexels (1080×1920 en pantallas grandes o retina, 720×1280 en el resto).
+- Se reproduce en bucle a velocidad 0,85 (`data-rate`) con un fundido en cada vuelta (`data-loop-end`).
+- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, vertical) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
 
 ## Marca
 
