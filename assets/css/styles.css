@@ -331,7 +331,9 @@ a { color: inherit; text-decoration: none; }
 .video-hero__media.is-fading { opacity: 0; }
 .video-hero__overlay {
   position: absolute; inset: 0;
-  background: rgba(6, 16, 42, .58);
+  /* Degradado suave: oscurece solo arriba (menú) y un poco abajo; deja ver el sol en las fachadas */
+  background:
+    linear-gradient(180deg, rgba(6, 16, 42, .62) 0%, rgba(6, 16, 42, .18) 24%, rgba(6, 16, 42, .06) 55%, rgba(6, 16, 42, .32) 100%);
 }
 
 /* Secuencia tipo vídeo: 3 planos de 7 s con movimiento de cámara y fundido de 1,5 s */
@@ -346,6 +348,7 @@ a { color: inherit; text-decoration: none; }
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   animation-fill-mode: both;
+  filter: saturate(1.12) contrast(1.06) brightness(1.04);  /* realza la luz del sol */
 }
 .kb__shot--1 { animation-name: kb-fade, kb-push;  animation-delay: -1.5s, -1.5s; }
 .kb__shot--2 { animation-name: kb-fade, kb-pan;   animation-delay: 5.5s, 5.5s; }
