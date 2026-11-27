@@ -57,11 +57,11 @@ git push -u origin main
 
 ## Vídeo de portada
 
-- Igual que en la referencia: a pantalla completa, sin texto, con un velo azul oscuro.
-- Es una secuencia animada (no un .mp4): tres fotos de edificios de viviendas de Madrid (Unsplash, licencia libre) con movimiento lento de cámara (acercamiento, barrido y panorámica vertical) y fundidos, en bucle de 21 s. Está hecha solo con CSS, así que pesa poco y no depende de ningún servidor de vídeo.
+- Igual que en la referencia: a pantalla completa y sin texto, con un degradado azul suave arriba para que se lea el menú.
+- Es una secuencia animada (no un .mp4): tres fotos de fachadas clásicas de viviendas de Madrid a pleno sol (Pexels, licencia libre) con movimiento lento de cámara (acercamiento, barrido y panorámica vertical) y fundidos, en bucle de 21 s. Está hecha solo con CSS, así que pesa poco y no depende de ningún servidor de vídeo.
 - Cambiar fotos: edita las tres URLs de `.kb__shot` en `index.html`.
 - Ritmo y movimientos: `@keyframes kb-push`, `kb-pan` y `kb-tilt` en `assets/css/styles.css`.
-- Oscuridad del velo: `.video-hero__overlay` (ahora 0.5).
+- Degradado y realce de luz: `.video-hero__overlay` y el `filter` de `.kb__shot` en `assets/css/styles.css`.
 - Para poner un vídeo real (grabado con dron o comprado en iStock): súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, horizontal) y sustituye el bloque `.kb` por
   `<video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video>`.
 
