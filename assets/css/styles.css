@@ -351,7 +351,7 @@ a { color: inherit; text-decoration: none; }
   filter: saturate(1.12) contrast(1.06) brightness(1.04);  /* realza la luz del sol */
 }
 .kb__shot--1 { animation-name: kb-fade, kb-push;  animation-delay: -1.5s, -1.5s; }
-.kb__shot--2 { animation-name: kb-fade, kb-pan;   animation-delay: 5.5s, 5.5s; }
+.kb__shot--2 { animation-name: kb-fade, kb-pan;   animation-delay: 5.5s, 5.5s; background-position: 50% 22%; }
 .kb__shot--3 { animation-name: kb-fade, kb-tilt;  animation-delay: 12.5s, 12.5s; }
 @keyframes kb-fade {
   0%    { opacity: 0; }
