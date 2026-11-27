@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <!-- El vídeo empieza a cargarse cuanto antes -->
-  <link rel="preload" as="image" href="https://images.pexels.com/videos/37895475/pexels-photo-37895475.jpeg?auto=compress&w=1920" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1620126122196-2edd13c0ebc5?w=2400&q=80&auto=format&fit=crop" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
@@ -57,18 +57,17 @@
 
   <main>
 
-    <!-- ============ 1. VÍDEO ============
-         Vídeo: Casa de la Villa (Plaza de la Villa, Madrid), de Paul Bredt en Pexels (licencia libre).
-         Pantalla completa, sin texto, con velo oscuro, en bucle. -->
+    <!-- ============ 1. VÍDEO DE PORTADA ============
+         Secuencia animada de 3 planos de edificios de viviendas de Madrid (fotos de Unsplash, licencia libre),
+         con movimiento lento de cámara y fundidos, en bucle. Pantalla completa, sin texto, con velo oscuro.
+         Para poner un vídeo .mp4 propio: sustituye el bloque .kb por
+         <video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video> -->
     <section class="video-hero">
-      <video class="video-hero__media"
-             autoplay muted playsinline preload="auto"
-             poster="https://images.pexels.com/videos/37895475/pexels-photo-37895475.jpeg?auto=compress&w=1920"
-             data-src-hd="https://videos.pexels.com/video-files/37895475/16078275_1920_1080_30fps.mp4"
-             data-src-sd="https://videos.pexels.com/video-files/37895475/16078274_1280_720_30fps.mp4"
-             data-loop-end="16.8"
-             data-rate="1"
-             aria-hidden="true"></video>
+      <div class="kb" aria-hidden="true">
+        <div class="kb__shot kb__shot--1" style="background-image:url('https://images.unsplash.com/photo-1620126122196-2edd13c0ebc5?w=2400&q=80&auto=format&fit=crop')"></div>
+        <div class="kb__shot kb__shot--2" style="background-image:url('https://images.unsplash.com/photo-1629696446265-ce6fbcb8f2d6?w=2400&q=80&auto=format&fit=crop')"></div>
+        <div class="kb__shot kb__shot--3" style="background-image:url('https://images.unsplash.com/photo-1593386804775-efff289b8c95?w=2400&q=80&auto=format&fit=crop')"></div>
+      </div>
       <div class="video-hero__overlay"></div>
     </section>
 

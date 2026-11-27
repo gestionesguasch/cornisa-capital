@@ -57,11 +57,13 @@ git push -u origin main
 
 ## Vídeo de portada
 
-- Igual que en la referencia: vídeo a pantalla completa, sin texto, con un velo azul oscuro.
-- Fuente: Casa de la Villa (Plaza de la Villa, Madrid), vídeo de Paul Bredt en Pexels (licencia libre, uso comercial permitido).
-- Se carga desde el servidor de Pexels (1920×1080 en pantallas grandes o retina, 1280×720 en el resto) y se repite en bucle con un fundido.
-- Oscuridad del velo: `.video-hero__overlay` en `assets/css/styles.css` (ahora 0.55).
-- Para usar tu propio vídeo: súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, horizontal) y cambia `data-src-hd` y `data-src-sd` por esa ruta.
+- Igual que en la referencia: a pantalla completa, sin texto, con un velo azul oscuro.
+- Es una secuencia animada (no un .mp4): tres fotos de edificios de viviendas de Madrid (Unsplash, licencia libre) con movimiento lento de cámara (acercamiento, barrido y panorámica vertical) y fundidos, en bucle de 21 s. Está hecha solo con CSS, así que pesa poco y no depende de ningún servidor de vídeo.
+- Cambiar fotos: edita las tres URLs de `.kb__shot` en `index.html`.
+- Ritmo y movimientos: `@keyframes kb-push`, `kb-pan` y `kb-tilt` en `assets/css/styles.css`.
+- Oscuridad del velo: `.video-hero__overlay` (ahora 0.5).
+- Para poner un vídeo real (grabado con dron o comprado en iStock): súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, horizontal) y sustituye el bloque `.kb` por
+  `<video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video>`.
 
 ## Marca
 
