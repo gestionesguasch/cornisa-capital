@@ -1,4 +1,4 @@
-// Cornisa Capital — interacciones básicas
+// Insula Real Estate — interacciones básicas
 (function () {
   const header = document.querySelector(".site-header");
   const drawer = document.getElementById("drawer");
