@@ -1,21 +1,32 @@
 # Cornisa Capital — web
 
 Web estática (HTML + CSS + JS, sin dependencias) de **Cornisa Capital**, boutique de inversión inmobiliaria en Madrid.
-Páginas: **Inicio** (`/`, con vídeo de portada) y **Nosotros** (`/nosotros`).
+Una página por apartado; se pasa de una a otra con el menú:
+
+- **Inicio** (`/`): solo la portada animada a pantalla completa.
+- **Proyectos** (`/proyectos`)
+- **Identidad** (`/identidad`): quiénes somos, cifras y equipo.
+- **Filosofía** (`/filosofia`): método, principios y compromiso ESG.
+- **Adquisiciones** (`/adquisiciones`): para presentar edificios.
 
 ## Estructura
 
 ```
 cornisa-capital/
-├── index.html            ← Inicio (vídeo, cifras, proyectos…)
-├── nosotros.html         ← Nosotros
-├── vercel.json           ← URLs limpias (/nosotros sin .html)
+├── index.html            ← Inicio (solo portada)
+├── proyectos.html
+├── identidad.html
+├── filosofia.html
+├── adquisiciones.html
+├── vercel.json           ← URLs sin .html y redirección /nosotros → /identidad
 ├── assets/
 │   ├── css/styles.css    ← colores y tipografías en :root
 │   ├── js/main.js        ← cabecera, menú, animaciones, vídeo, contadores, carrusel
 │   └── brand/            ← logos en SVG (vectoriales) y PNG
 └── README.md
 ```
+
+La cabecera, el menú y el pie de página son iguales en todas las páginas: si cambias uno, cámbialo en los cinco archivos.
 
 ## Verlo en tu ordenador
 
@@ -48,8 +59,9 @@ git push -u origin main
 
 ## Qué personalizar antes de publicar
 
-- **Cifras de la home** (120 MM €, 14 edificios, 32k m²): son de ejemplo. Cámbialas en `index.html` (atributo `data-to`) o borra la sección.
-- **Proyectos de la home**: nombres, barrios y fotos de ejemplo.
+- **Cifras** (120 MM €, 14 edificios, 32k m²) en `identidad.html`: son de ejemplo. Cámbialas (atributo `data-to`) o borra la sección.
+- **Proyectos** en `proyectos.html`: nombres, barrios y fotos de ejemplo.
+- **Criterios de inversión** en `adquisiciones.html`: revísalos para que digan exactamente lo que buscáis.
 - Dirección, teléfono, email y número de WhatsApp (pie de página y botón flotante).
 - Razón social y datos de registro (pie de página).
 - Fotos: ahora se cargan desde Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas en `index.html`.

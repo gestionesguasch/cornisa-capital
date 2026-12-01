@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos | Cornisa Capital</title>
+  <meta name="description" content="Proyectos de Cornisa Capital: edificios singulares rehabilitados en los barrios más consolidados de Madrid." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+
+  <!-- Tipografías: Cormorant Garamond (titulares y logo) + Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1673906503497-4dea1263a89c?w=2400&q=80&auto=format&fit=crop" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ CABECERA (igual en todas las páginas) ============ -->
+  <header class="site-header" id="top">
+    <a href="index.html" class="brand" aria-label="Cornisa Capital, inicio">
+      <img src="assets/brand/logo-horizontal-white.svg" alt="Cornisa Capital" class="brand-light" />
+      <img src="assets/brand/logo-horizontal.svg" alt="" class="brand-dark" aria-hidden="true" />
+    </a>
+
+    <nav class="main-nav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html" class="is-active" aria-current="page">Proyectos</a>
+      <a href="identidad.html">Identidad</a>
+      <a href="filosofia.html">Filosofía</a>
+      <a href="adquisiciones.html">Adquisiciones</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#inversores" class="btn btn-accent btn-sm">Área inversores</a>
+      <div class="lang"><a href="#" class="is-active">ES</a><span>|</span><a href="#">EN</a></div>
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú lateral (hamburguesa) -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" aria-label="Cerrar menú">&times;</button>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html" class="is-active" aria-current="page">Proyectos</a>
+      <a href="identidad.html">Identidad</a>
+      <a href="filosofia.html">Filosofía</a>
+      <a href="adquisiciones.html">Adquisiciones</a>
+    </nav>
+    <div class="drawer-contact">
+      <p><a href="mailto:info@cornisacapital.com">info@cornisacapital.com</a></p>
+      <p><a href="tel:+34000000000">+34 000 000 000</a></p>
+    </div>
+    <a href="#inversores" class="btn btn-accent">Área inversores</a>
+  </aside>
+  <div class="drawer-backdrop"></div>
+
+  <main>
+    <!-- ============ CABECERA DE PÁGINA ============ -->
+    <section class="hero hero--page">
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1673906503497-4dea1263a89c?w=2400&q=80&auto=format&fit=crop')"></div>
+      <div class="hero-overlay"></div>
+      <h1 class="hero-title reveal">PROYECTOS</h1>
+      <p class="hero-sub reveal">Patrimonio gestionado con rigor y compromiso</p>
+    </section>
+
+    <!-- ============ LISTADO ============
+         PROYECTOS DE EJEMPLO: cambia nombres, barrios y fotos por los tuyos. -->
+    <section class="projects projects--page">
+      <div class="projects-grid">
+        <article class="project reveal">
+          <div class="project__img"><img src="https://images.unsplash.com/photo-1671682915351-ea647be31939?w=900&q=80&auto=format&fit=crop" alt="Fachada de ladrillo con balcones de forja" loading="lazy" /></div>
+          <h3>Residencial Chamberí</h3>
+          <p>Chamberí · Rehabilitación integral</p>
+        </article>
+        <article class="project reveal">
+          <div class="project__img"><img src="https://images.unsplash.com/photo-1785181042978-97dce80ee5c5?w=900&q=80&auto=format&fit=crop" alt="Edificio con miradores acristalados" loading="lazy" /></div>
+          <h3>Edificio Miradores</h3>
+          <p>Justicia · Viviendas</p>
+        </article>
+        <article class="project reveal">
+          <div class="project__img"><img src="https://images.unsplash.com/photo-1643500997848-95c202b683cf?w=900&q=80&auto=format&fit=crop" alt="Balcones de un edificio clásico" loading="lazy" /></div>
+          <h3>Palacete Almagro</h3>
+          <p>Almagro · Residencial</p>
+        </article>
+        <article class="project reveal">
+          <div class="project__img"><img src="https://images.unsplash.com/photo-1743432025864-6fe38295ec3b?w=900&q=80&auto=format&fit=crop" alt="Fachada amarilla con balcones" loading="lazy" /></div>
+          <h3>Casa Lavapiés</h3>
+          <p>Embajadores · Rehabilitación</p>
+        </article>
+        <article class="project reveal">
+          <div class="project__img"><img src="https://images.unsplash.com/photo-1577395740660-68395d879e08?w=900&q=80&auto=format&fit=crop" alt="Fachada ornamentada con contraventanas" loading="lazy" /></div>
+          <h3>Residencial Salamanca</h3>
+          <p>Salamanca · Viviendas</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE (igual en todas las páginas interiores) ============ -->
+  <footer class="site-footer" id="contacto">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/brand/logo-stacked-white.svg" alt="Cornisa Capital" />
+        <p>Boutique de inversión inmobiliaria</p>
+      </div>
+      <ul class="footer-links strong">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="identidad.html">Identidad</a></li>
+        <li><a href="filosofia.html">Filosofía</a></li>
+        <li><a href="adquisiciones.html">Adquisiciones</a></li>
+      </ul>
+      <ul class="footer-links">
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Privacidad y cookies</a></li>
+        <li><a href="#">Canal de denuncias</a></li>
+      </ul>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>[Dirección], Madrid</p>
+        <p><a href="mailto:info@cornisacapital.com">info@cornisacapital.com</a></p>
+        <p><a href="tel:+34000000000">+34 000 000 000</a></p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p>Cornisa Capital · [Razón social y datos de registro]</p>
+      <p>&copy; <span id="year"></span> Cornisa Capital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/34000000000" class="whatsapp" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
