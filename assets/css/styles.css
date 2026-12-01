@@ -1,20 +1,21 @@
 /* =========================================================
    Cornisa Capital — estilos
-   Paleta (azul corporativo + azul acero) y tipografías en variables: cámbialas aquí.
+   Paleta (azul marino + piedra + pizarra) y tipografías en variables: cámbialas aquí.
    ========================================================= */
 :root {
-  --navy: #06102a;        /* azul corporativo muy oscuro */
-  --navy-2: #0f1d44;
-  --accent: #2f6db5;      /* azul acero */
-  --accent-dark: #255a98;
+  --navy: #0b1f3a;        /* azul marino */
+  --navy-2: #16305a;
+  --accent: #e9e4da;      /* piedra */
+  --accent-dark: #d9d2c4;
+  --slate: #5b6675;       /* pizarra */
   --ink: #0d0d0d;
   --ink-2: #1a1a1a;
   --bone: #ebe8e3;
   --cream: #eae8e4;
   --white: #ffffff;
 
-  --serif: "Baskervville", "Times New Roman", serif;
-  --sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --pad-x: clamp(20px, 5.5vw, 80px);
 }
@@ -49,7 +50,9 @@ a { color: inherit; text-decoration: none; }
   transition: background 0.25s, transform 0.25s;
 }
 .btn-sm { font-size: 12px; padding: 13px 28px; }
-.btn-accent { background: var(--accent); color: var(--white); }
+.btn-accent { background: var(--accent); color: var(--navy); }
+.site-header.scrolled .btn-accent { background: var(--navy); color: var(--white); }
+.site-header.scrolled .btn-accent:hover { background: var(--navy-2); }
 .btn-accent:hover { background: var(--accent-dark); transform: translateY(-1px); }
 
 /* ---------- Cabecera ---------- */
@@ -167,7 +170,7 @@ a { color: inherit; text-decoration: none; }
 .hero-title {
   position: relative;
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(56px, 9vw, 120px);
   letter-spacing: 0.02em;
   margin: 0;
@@ -191,7 +194,7 @@ a { color: inherit; text-decoration: none; }
 }
 .manifesto-title {
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 500;
   color: var(--navy);
   font-size: clamp(32px, 4.2vw, 58px);
   line-height: 1.2;
@@ -221,7 +224,7 @@ a { color: inherit; text-decoration: none; }
 }
 .section-title {
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(54px, 8vw, 110px);
   letter-spacing: 0.02em;
   text-align: center;
@@ -320,7 +323,7 @@ a { color: inherit; text-decoration: none; }
   height: 100svh;
   min-height: 560px;
   overflow: hidden;
-  background: #06102a;
+  background: #0b1f3a;
 }
 .video-hero__media {
   position: absolute; inset: 0;
@@ -333,7 +336,7 @@ a { color: inherit; text-decoration: none; }
   position: absolute; inset: 0;
   /* Degradado suave: oscurece solo arriba (menú) y un poco abajo; deja ver el sol en las fachadas */
   background:
-    linear-gradient(180deg, rgba(6, 16, 42, .62) 0%, rgba(6, 16, 42, .18) 24%, rgba(6, 16, 42, .06) 55%, rgba(6, 16, 42, .32) 100%);
+    linear-gradient(180deg, rgba(11, 31, 58, .62) 0%, rgba(11, 31, 58, .18) 24%, rgba(11, 31, 58, .06) 55%, rgba(11, 31, 58, .32) 100%);
 }
 
 /* Secuencia tipo vídeo: 3 planos de 7 s con movimiento de cámara y fundido de 1,5 s */
@@ -399,6 +402,7 @@ a { color: inherit; text-decoration: none; }
   line-height: 1;
   margin: 0 0 14px;
   font-variant-numeric: lining-nums;
+  font-weight: 500;
 }
 .stat-num sup { font-size: 0.6em; vertical-align: 0.35em; margin-left: 2px; }
 .stat-unit { font-size: 24px; font-weight: 500; margin: 0 0 16px; }
