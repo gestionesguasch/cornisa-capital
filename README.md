@@ -1,6 +1,6 @@
-# Cornisa Capital — web
+# Insula Real Estate — web
 
-Web estática (HTML + CSS + JS, sin dependencias) de **Cornisa Capital**, boutique de inversión inmobiliaria en Madrid.
+Web estática (HTML + CSS + JS, sin dependencias) de **Insula Real Estate**, boutique de inversión inmobiliaria en Madrid.
 Una página por apartado; se pasa de una a otra con el menú:
 
 - **Inicio** (`/`): solo la portada animada a pantalla completa.
@@ -12,7 +12,7 @@ Una página por apartado; se pasa de una a otra con el menú:
 ## Estructura
 
 ```
-cornisa-capital/
+cornisa-capital/          ← carpeta del repositorio
 ├── index.html            ← Inicio (solo portada)
 ├── proyectos.html
 ├── identidad.html
@@ -42,7 +42,7 @@ npx serve .
 cd cornisa-capital
 git init
 git add .
-git commit -m "Primera versión de la web de Cornisa Capital"
+git commit -m "Primera versión de la web"
 git branch -M main
 git remote add origin https://github.com/TU_USUARIO/cornisa-capital.git
 git push -u origin main
@@ -62,7 +62,7 @@ git push -u origin main
 - **Cifras** (120 MM €, 14 edificios, 32k m²) en `identidad.html`: son de ejemplo. Cámbialas (atributo `data-to`) o borra la sección.
 - **Proyectos** en `proyectos.html`: nombres, barrios y fotos de ejemplo.
 - **Criterios de inversión** en `adquisiciones.html`: revísalos para que digan exactamente lo que buscáis.
-- Dirección, teléfono, email y número de WhatsApp (pie de página y botón flotante).
+- Dirección, teléfono, email (ahora `info@tudominio.com`) y número de WhatsApp (pie de página y botón flotante).
 - Razón social y datos de registro (pie de página).
 - Fotos: ahora se cargan desde Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas en `index.html`.
 - Colores: variables `--navy` y `--accent` en `assets/css/styles.css`.
@@ -81,4 +81,6 @@ git push -u origin main
 
 - Azul marino `#0B1F3A` (principal) · Piedra `#E9E4DA` (fondos y botones sobre oscuro) · Pizarra `#5B6675` (textos secundarios)
 - Titulares y logotipo: Cormorant Garamond · Texto: Inter (Google Fonts)
-- Logotipo tipográfico: el nombre en Cormorant Garamond con una doble línea encima que dibuja la cornisa. Icono: la "C" con la misma doble línea.
+- Logotipo tipográfico: INSULA en Cormorant Garamond con una doble línea encima (la cornisa) y "REAL ESTATE · MADRID" debajo en la versión vertical.
+- Icono: la "I" convertida en columna clásica, con doble línea arriba (capitel) y abajo (basa).
+- *Insula* era el nombre del edificio de viviendas de varias plantas en la antigua Roma.
