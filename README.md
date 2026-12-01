@@ -67,6 +67,6 @@ git push -u origin main
 
 ## Marca
 
-- Azul corporativo `#06102A` · Azul acero `#2F6DB5` (acento: botones y cornisa del logo)
-- Titulares: Baskervville · Texto y logotipo: Jost (Google Fonts)
-- El símbolo es una "C" coronada por una cornisa en azul acero.
+- Azul marino `#0B1F3A` (principal) · Piedra `#E9E4DA` (fondos y botones sobre oscuro) · Pizarra `#5B6675` (textos secundarios)
+- Titulares y logotipo: Cormorant Garamond · Texto: Inter (Google Fonts)
+- Logotipo tipográfico: el nombre en Cormorant Garamond con una doble línea encima que dibuja la cornisa. Icono: la "C" con la misma doble línea.
