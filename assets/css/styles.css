@@ -512,7 +512,7 @@ p { line-height: 1.75; }
   padding: 0 var(--pad-x); scrollbar-width: none;
 }
 .carousel__track::-webkit-scrollbar { display: none; }
-.carousel__item { flex: 0 0 calc((100% - 2 * var(--pad-x) - 44px) / 3); scroll-snap-align: start; color: var(--white); }
+.carousel__item { flex: 0 0 calc((100% - 44px) / 3); scroll-snap-align: start; color: var(--white); }
 .carousel__item .project__img { aspect-ratio: 3 / 2; }
 .carousel__item h3 { margin: 22px 0 0; font-size: 13px; font-weight: 400; letter-spacing: 0.16em; text-transform: uppercase; }
 .carousel__btn {
