@@ -5,7 +5,7 @@ Inspirada en la estructura de imparcapital.com: **cada apartado es una página d
 
 | Página | Archivo | Contenido |
 |---|---|---|
-| Inicio | `index.html` | Solo la portada animada a pantalla completa |
+| Inicio | `index.html` | Portada animada y, debajo, un resumen de cada apartado (cifras, identidad, filosofía, carrusel de proyectos, adquisiciones y ESG) con botón a su página |
 | Identidad | `identidad.html` | Quiénes somos, cifras, transformación y equipo |
 | Filosofía | `filosofia.html` | Selección, principios y 4 bloques de cómo invertimos |
 | Vehículos de inversión | `vehiculos.html` | Formas de invertir, ficha de estrategia y gestora |
@@ -18,11 +18,17 @@ Inspirada en la estructura de imparcapital.com: **cada apartado es una página d
 | Legales | `aviso-legal.html`, `privacidad.html` | Plantillas a completar |
 | Error | `404.html` | Página de "no encontrada" |
 
+## Idiomas
+
+La web está en español (raíz) y en inglés (carpeta `en/`, con los mismos nombres de archivo). El botón ES | EN de la cabecera
+lleva a la misma página en el otro idioma. Si cambias un texto, cámbialo en las dos versiones.
+
 ## Estructura
 
 ```
 cornisa-capital/          ← carpeta del repositorio
-├── *.html                ← una página por apartado
+├── *.html                ← una página por apartado (español)
+├── en/                   ← las mismas páginas en inglés
 ├── _redirects, _headers  ← configuración de Cloudflare Pages (redirecciones y caché)
 ├── vercel.json           ← lo mismo para Vercel (si algún día se usa)
 ├── sitemap.xml, robots.txt

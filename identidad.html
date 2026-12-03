@@ -6,8 +6,9 @@
   <title>Identidad | Insula</title>
   <meta name="description" content="Quiénes somos: una firma independiente de private equity especializada en activos inmobiliarios residenciales en Madrid." />
   <link rel="canonical" href="https://insula.pages.dev/identidad" />
+  <link rel="alternate" hreflang="es" href="https://insula.pages.dev/identidad" />
+  <link rel="alternate" hreflang="en" href="https://insula.pages.dev/en/identidad" />
   <meta name="theme-color" content="#0b1f3a" />
-  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn...) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Insula Private Equity" />
   <meta property="og:title" content="Identidad | Insula" />
@@ -18,13 +19,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
-
-  <!-- Tipografías: Cormorant Garamond (titulares) + Poppins (texto, la misma del logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=2400&q=80&auto=format&fit=crop" />
-
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -32,7 +30,7 @@
 
   <!-- ============ CABECERA (igual en todas las páginas) ============ -->
   <header class="site-header">
-    <a href="index.html" class="brand" aria-label="Insula Private Equity, inicio">
+    <a href="index.html" class="brand" aria-label="Insula Private Equity">
       <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" class="brand-light" width="170" height="52" />
       <img src="assets/brand/logo-stacked.svg" alt="" class="brand-dark" aria-hidden="true" width="138" height="42" />
     </a>
@@ -43,15 +41,14 @@
       <a href="vehiculos.html">Vehículos</a>
     </nav>
     <div class="header-actions">
-      <a href="contacto.html#inversores" class="btn btn-accent btn-sm">Área inversores</a>
-      <div class="lang"><a href="#" class="is-active" aria-current="true">ES</a><span>|</span><a href="#" title="Próximamente">EN</a></div>
+      <a href="contacto.html#inversores" class="btn btn-outline btn-sm">Área inversores</a>
+      <div class="lang"><a href="identidad.html" hreflang="es" lang="es" class="is-active" aria-current="true">ES</a><span>|</span><a href="en/identidad.html" hreflang="en" lang="en">EN</a></div>
       <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Menú lateral (hamburguesa): todas las páginas -->
   <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menú">
     <button class="drawer-close" aria-label="Cerrar menú">&times;</button>
     <nav>
@@ -70,12 +67,12 @@
       <p><a href="mailto:info@tudominio.com">info@tudominio.com</a></p>
       <p><a href="tel:+34000000000">+34 000 000 000</a></p>
     </div>
-    <a href="contacto.html#inversores" class="btn btn-accent">Área inversores</a>
+    <div class="lang" style="display:flex;color:#fff"><a href="identidad.html" hreflang="es" lang="es" class="is-active" aria-current="true">ES</a><span>|</span><a href="en/identidad.html" hreflang="en" lang="en">EN</a></div>
+    <a href="contacto.html#inversores" class="btn btn-outline">Área inversores</a>
   </aside>
   <div class="drawer-backdrop"></div>
 
   <main id="contenido">
-    <!-- ============ CABECERA DE PÁGINA (pantalla completa) ============ -->
     <section class="page-hero page-hero--split">
       <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=2400&q=80&auto=format&fit=crop');background-position:center"></div>
       <div class="shade"></div>
@@ -84,11 +81,10 @@
       <span class="scroll-cue" aria-hidden="true"></span>
     </section>
 
-    <!-- ============ MANIFIESTO ============ -->
     <section class="section section--light">
       <h2 class="section-title manifesto-title reveal">EL CRITERIO DE LO SINGULAR, <em>CONVERTIDO EN VALOR</em></h2>
       <div class="split">
-        <figure class="split__media reveal"><img src="https://images.unsplash.com/photo-1646092970097-63189b03f9de?w=1400&q=80&auto=format&fit=crop" alt="Luz natural entrando sobre una pared clásica" loading="lazy" /></figure>
+        <figure class="split__media reveal"><img src="https://images.unsplash.com/photo-1646092970097-63189b03f9de?w=1400&q=80&auto=format&fit=crop" alt="Luz natural sobre una pared clásica" loading="lazy" /></figure>
         <div class="split__text reveal d1">
           <h2 class="section-title">UN SOCIO <em>PARA CADA ACTIVO</em></h2>
           <p>Invertimos capital propio y de nuestros socios en edificios residenciales de los barrios más consolidados de Madrid. Cada operación se analiza como una inversión independiente, con su propia tesis, su presupuesto y su calendario.</p>
@@ -98,20 +94,16 @@
       </div>
     </section>
 
-    <!-- ============ CIFRAS ============
-         CIFRAS DE EJEMPLO: sustitúyelas por las reales o elimina esta sección antes de publicar. -->
     <section class="stats" aria-label="Cifras">
       <div class="stat reveal"><p class="stat-num"><span class="count" data-to="120">120</span><sup>+</sup></p><p class="stat-unit">MM €</p><p class="stat-label">Activos gestionados</p></div>
       <div class="stat reveal d1"><p class="stat-num"><span class="count" data-to="14">14</span></p><p class="stat-unit">edificios</p><p class="stat-label">Operaciones realizadas</p></div>
       <div class="stat reveal d2"><p class="stat-num"><span class="count" data-to="32">32</span>k</p><p class="stat-unit">m²</p><p class="stat-label">Superficie transformada</p></div>
     </section>
 
-    <!-- ============ PERSPECTIVA ============ -->
     <section class="section section--paper center">
       <p class="eyebrow reveal">Perspectiva</p>
       <h2 class="section-title reveal">TRANSFORMACIÓN</h2>
-      <p class="lead reveal" style="margin-top:26px">Convertimos edificios infrautilizados en viviendas de calidad: recuperamos su fachada y sus elementos originales,
-        renovamos instalaciones y eficiencia energética y los adaptamos a cómo se vive hoy en Madrid.</p>
+      <p class="lead reveal" style="margin-top:26px">Convertimos edificios infrautilizados en viviendas de calidad: recuperamos su fachada y sus elementos originales, renovamos instalaciones y eficiencia energética y los adaptamos a cómo se vive hoy en Madrid.</p>
       <div class="triptych">
         <figure class="reveal"><img src="https://images.pexels.com/photos/16111922/pexels-photo-16111922.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Fachada de ladrillo de un edificio clásico de Madrid" loading="lazy" /></figure>
         <figure class="reveal d1"><img src="https://images.pexels.com/photos/8482646/pexels-photo-8482646.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Técnico revisando planos durante una rehabilitación" loading="lazy" /></figure>
@@ -130,7 +122,7 @@
     </section>
   </main>
 
-  <!-- ============ PIE (igual en todas las páginas interiores) ============ -->
+  <!-- ============ PIE ============ -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -168,7 +160,7 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/34000000000" class="whatsapp" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+  <a href="https://wa.me/34000000000" class="whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
   </a>
 
