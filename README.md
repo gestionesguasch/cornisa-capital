@@ -1,6 +1,6 @@
-# Insula Real Estate — web
+# Insula — web
 
-Web estática (HTML + CSS + JS, sin dependencias) de **Insula Real Estate**, boutique de inversión inmobiliaria en Madrid.
+Web estática (HTML + CSS + JS, sin dependencias) de **Insula**, firma de private equity que invierte en activos inmobiliarios en Madrid.
 Una página por apartado; se pasa de una a otra con el menú:
 
 - **Inicio** (`/`): solo la portada animada a pantalla completa.
@@ -81,6 +81,6 @@ git push -u origin main
 
 - Azul marino `#0B1F3A` (principal) · Piedra `#E9E4DA` (fondos y botones sobre oscuro) · Pizarra `#5B6675` (textos secundarios)
 - Titulares y logotipo: Cormorant Garamond · Texto: Inter (Google Fonts)
-- Logotipo tipográfico: INSULA en Cormorant Garamond con una doble línea encima (la cornisa) y "REAL ESTATE · MADRID" debajo en la versión vertical.
+- Logotipo tipográfico: INSULA en Cormorant Garamond con una doble línea encima (la cornisa) y "PRIVATE EQUITY · MADRID" debajo en la versión vertical.
 - Icono: la "I" convertida en columna clásica, con doble línea arriba (capitel) y abajo (basa).
 - *Insula* era el nombre del edificio de viviendas de varias plantas en la antigua Roma.
