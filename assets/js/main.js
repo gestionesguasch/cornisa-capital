@@ -1,4 +1,4 @@
-// Insula Real Estate — interacciones básicas
+// Insula — interacciones básicas
 (function () {
   const header = document.querySelector(".site-header");
   const drawer = document.getElementById("drawer");
