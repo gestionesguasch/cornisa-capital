@@ -98,11 +98,22 @@
       const subject = encodeURIComponent(form.dataset.subject || "Contacto desde la web");
       window.location.href = `mailto:${form.dataset.mailto}?subject=${subject}&body=${encodeURIComponent(lines.join("\n"))}`;
       const msg = form.querySelector(".form-msg");
-      if (msg) msg.textContent = "Se abrirá tu correo con el mensaje preparado. Solo tienes que enviarlo.";
+      if (msg) msg.textContent = form.dataset.sent || "Se abrirá tu correo con el mensaje preparado. Solo tienes que enviarlo.";
     });
   });
 
-  // 8. Año del copyright
+  // 8. Carrusel de proyectos de la página de inicio (flechas)
+  document.querySelectorAll(".carousel").forEach((c) => {
+    const track = c.querySelector(".carousel__track");
+    const step = () => (track.querySelector(".carousel__item")?.offsetWidth || 300) + 22;
+    c.querySelector(".carousel__btn--prev")?.addEventListener("click", () => track.scrollBy({ left: -step() }));
+    c.querySelector(".carousel__btn--next")?.addEventListener("click", () => {
+      const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 5;
+      track.scrollTo({ left: end ? 0 : track.scrollLeft + step() });
+    });
+  });
+
+  // 9. Año del copyright
   const y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
