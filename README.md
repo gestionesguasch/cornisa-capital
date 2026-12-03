@@ -1,86 +1,72 @@
 # Insula — web
 
-Web estática (HTML + CSS + JS, sin dependencias) de **Insula**, firma de private equity que invierte en activos inmobiliarios en Madrid.
-Una página por apartado; se pasa de una a otra con el menú:
+Web estática (HTML + CSS + JS, sin dependencias) de **Insula Private Equity**, firma de private equity que invierte en activos inmobiliarios residenciales en Madrid.
+Inspirada en la estructura de imparcapital.com: **cada apartado es una página distinta** y se pasa de una a otra con el menú.
 
-- **Inicio** (`/`): solo la portada animada a pantalla completa.
-- **Proyectos** (`/proyectos`)
-- **Identidad** (`/identidad`): quiénes somos, cifras y equipo.
-- **Filosofía** (`/filosofia`): método, principios y compromiso ESG.
-- **Adquisiciones** (`/adquisiciones`): para presentar edificios.
+| Página | Archivo | Contenido |
+|---|---|---|
+| Inicio | `index.html` | Solo la portada animada a pantalla completa |
+| Identidad | `identidad.html` | Quiénes somos, cifras, transformación y equipo |
+| Filosofía | `filosofia.html` | Selección, principios y 4 bloques de cómo invertimos |
+| Vehículos de inversión | `vehiculos.html` | Formas de invertir, ficha de estrategia y gestora |
+| Proyectos | `proyectos.html` | Listado con filtros (Residencial / Living / Uso mixto) |
+| Ficha de proyecto | `proyecto-*.html` | Una página por proyecto: datos, textos, fotos y otros proyectos |
+| ESG | `compromiso.html` | Medio ambiente, impacto social y gobernanza |
+| Equipo | `equipo.html` | Miembros del equipo |
+| Adquisiciones | `adquisiciones.html` | Criterios, proceso y formulario para presentar edificios |
+| Contacto | `contacto.html` | Datos de contacto y formulario (también "Área inversores") |
+| Legales | `aviso-legal.html`, `privacidad.html` | Plantillas a completar |
+| Error | `404.html` | Página de "no encontrada" |
 
 ## Estructura
 
 ```
 cornisa-capital/          ← carpeta del repositorio
-├── index.html            ← Inicio (solo portada)
-├── proyectos.html
-├── identidad.html
-├── filosofia.html
-├── adquisiciones.html
-├── vercel.json           ← URLs sin .html y redirección /nosotros → /identidad
+├── *.html                ← una página por apartado
+├── _redirects, _headers  ← configuración de Cloudflare Pages (redirecciones y caché)
+├── vercel.json           ← lo mismo para Vercel (si algún día se usa)
+├── sitemap.xml, robots.txt
 ├── assets/
 │   ├── css/styles.css    ← colores y tipografías en :root
-│   ├── js/main.js        ← cabecera, menú, animaciones, vídeo, contadores, carrusel
-│   └── brand/            ← logos en SVG (vectoriales) y PNG
+│   ├── js/main.js        ← cabecera, menú, animaciones, contadores, filtros y formularios
+│   └── brand/            ← logos en SVG (vectoriales) y PNG, favicon
 └── README.md
 ```
 
-La cabecera, el menú y el pie de página son iguales en todas las páginas: si cambias uno, cámbialo en los cinco archivos.
+La cabecera, el menú y el pie son iguales en todas las páginas: se generan con un script, así que si cambias uno a mano, cámbialo en todos los archivos.
 
-## Verlo en tu ordenador
+## Publicar en Cloudflare Pages (insula.pages.dev)
 
-Abre `index.html` con doble clic, o mejor con un servidor local:
+1. Entra en dash.cloudflare.com → **Workers & Pages → Create → Pages → Connect to Git**.
+2. Elige el repositorio `cornisa-capital` de GitHub.
+3. Project name: **insula** (esto da la dirección `insula.pages.dev`; si el nombre ya está cogido, Cloudflare añade letras).
+4. Framework preset: **None**. Build command: vacío. Build output directory: `/`.
+5. **Save and Deploy**. Cada cambio que subas a `main` en GitHub vuelve a publicar la web sola.
 
-```bash
-npx serve .
-```
-
-## Subir a GitHub
-
-```bash
-cd cornisa-capital
-git init
-git add .
-git commit -m "Primera versión de la web"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/cornisa-capital.git
-git push -u origin main
-```
-
-(Primero crea el repositorio vacío `cornisa-capital` en github.com → New repository.)
-
-## Publicar en Vercel
-
-1. Entra en vercel.com → **Add New… → Project**.
-2. Importa el repositorio `cornisa-capital` desde GitHub.
-3. Framework Preset: **Other**. No hace falta build command ni output directory.
-4. **Deploy**. Cada `git push` a `main` vuelve a publicar la web sola.
+Cloudflare quita el `.html` de las direcciones (`/proyectos` en vez de `/proyectos.html`) y usa `404.html` automáticamente.
 
 ## Qué personalizar antes de publicar
 
-- **Cifras** (120 MM €, 14 edificios, 32k m²) en `identidad.html`: son de ejemplo. Cámbialas (atributo `data-to`) o borra la sección.
-- **Proyectos** en `proyectos.html`: nombres, barrios y fotos de ejemplo.
-- **Criterios de inversión** en `adquisiciones.html`: revísalos para que digan exactamente lo que buscáis.
-- Dirección, teléfono, email (ahora `info@tudominio.com`) y número de WhatsApp (pie de página y botón flotante).
-- Razón social y datos de registro (pie de página).
-- Fotos: ahora se cargan desde Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas en `index.html`.
-- Colores: variables `--navy` y `--accent` en `assets/css/styles.css`.
+- **Cifras** (120 MM €, 14 edificios, 32k m²) en `identidad.html`: son de ejemplo.
+- **Proyectos**: los 6 proyectos, sus datos y fotos son de ejemplo (llevan la nota "Proyecto de ejemplo").
+- **Vehículos**: completa la ficha de estrategia (importes, plazos) y los datos de la sociedad gestora.
+- **Equipo**: nombres, cargos y fotos.
+- Dirección, teléfono, email (ahora `info@tudominio.com`) y número de WhatsApp.
+- Razón social y datos registrales (pie y páginas legales). Las páginas legales son plantillas: revísalas con un abogado.
+- **Formularios**: sin servidor, al enviar abren el correo del visitante con el mensaje ya escrito. Para recibirlos directamente,
+  crea un formulario en un servicio como Formspree y pon su dirección en el atributo `action` del `<form>`.
+- Fotos: se cargan desde Pexels y Unsplash (licencia gratuita). Para usar las tuyas, guárdalas en `assets/img/` y cambia las rutas.
 
-## Vídeo de portada
+## Portada
 
-- Igual que en la referencia: a pantalla completa y sin texto, con un degradado azul suave arriba para que se lea el menú.
-- Es una secuencia animada (no un .mp4): tres fotos de fachadas clásicas de viviendas de Madrid a pleno sol (Pexels, licencia libre) con movimiento lento de cámara (acercamiento, barrido y panorámica vertical) y fundidos, en bucle de 21 s. Está hecha solo con CSS, así que pesa poco y no depende de ningún servidor de vídeo.
-- Cambiar fotos: edita las tres URLs de `.kb__shot` en `index.html`.
-- Ritmo y movimientos: `@keyframes kb-push`, `kb-pan` y `kb-tilt` en `assets/css/styles.css`.
-- Degradado y realce de luz: `.video-hero__overlay` y el `filter` de `.kb__shot` en `assets/css/styles.css`.
-- Para poner un vídeo real (grabado con dron o comprado en iStock): súbelo como `assets/video/portada.mp4` (mejor < 10 MB, sin audio, horizontal) y sustituye el bloque `.kb` por
-  `<video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video>`.
+Secuencia animada de tres fotos de fachadas clásicas de Madrid a pleno sol, con movimiento lento de cámara y fundidos (solo CSS).
+Para poner un vídeo real, súbelo como `assets/video/portada.mp4` y sustituye el bloque `.kb` de `index.html` por
+`<video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video>`.
 
 ## Marca
 
-- Azul marino `#0B1F3A` (principal) · Piedra `#E9E4DA` (fondos y botones sobre oscuro) · Pizarra `#5B6675` (textos secundarios)
-- Titulares y logotipo: Cormorant Garamond · Texto: Inter (Google Fonts)
-- Logotipo tipográfico: INSULA en Cormorant Garamond con una doble línea encima (la cornisa) y "PRIVATE EQUITY · MADRID" debajo en la versión vertical.
-- Icono: la "I" convertida en columna clásica, con doble línea arriba (capitel) y abajo (basa).
+- Azul marino `#0B1F3A` · Piedra `#E9E4DA` · Pizarra `#5B6675` · Fondo claro `#F4F1EB`
+- Logotipo: INSULA en mayúsculas anchas con remates en cuña (Marcellus engrosada, convertida a trazos) y "PRIVATE EQUITY"
+  debajo en Poppins Light muy espaciada. Icono: la "I" de la misma letra.
+- Tipografías de la web: Cormorant Garamond (titulares) y Poppins (texto), de Google Fonts.
 - *Insula* era el nombre del edificio de viviendas de varias plantas en la antigua Roma.

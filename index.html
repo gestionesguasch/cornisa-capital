@@ -4,69 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Insula | Private equity inmobiliario en Madrid</title>
-  <meta name="description" content="Insula, firma de private equity que invierte en activos inmobiliarios en Madrid. Compramos y rehabilitamos edificios singulares en los barrios más consolidados de la ciudad." />
+  <meta name="description" content="Insula es una firma de private equity que invierte en activos inmobiliarios residenciales en Madrid: adquirimos, rehabilitamos y gestionamos edificios con potencial." />
+  <link rel="canonical" href="https://insula.pages.dev/" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Insula Private Equity" />
+  <meta property="og:title" content="Insula | Private equity inmobiliario en Madrid" />
+  <meta property="og:description" content="Insula es una firma de private equity que invierte en activos inmobiliarios residenciales en Madrid: adquirimos, rehabilitamos y gestionamos edificios con potencial." />
+  <meta property="og:url" content="https://insula.pages.dev/" />
+  <meta property="og:image" content="https://images.pexels.com/photos/19555630/pexels-photo-19555630.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
 
-  <!-- Tipografías: Cormorant Garamond (titulares y logo) + Inter (texto) -->
+  <!-- Tipografías: Cormorant Garamond (titulares) + Poppins (texto, la misma del logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="https://images.pexels.com/photos/19555630/pexels-photo-19555630.jpeg?auto=compress&cs=tinysrgb&w=2400" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body class="home">
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
 
   <!-- ============ CABECERA (igual en todas las páginas) ============ -->
-  <header class="site-header" id="top">
-    <a href="index.html" class="brand" aria-label="Insula, inicio">
-      <img src="assets/brand/logo-horizontal-white.svg" alt="Insula" class="brand-light" />
-      <img src="assets/brand/logo-horizontal.svg" alt="" class="brand-dark" aria-hidden="true" />
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Insula Private Equity, inicio">
+      <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" class="brand-light" width="170" height="52" />
+      <img src="assets/brand/logo-stacked.svg" alt="" class="brand-dark" aria-hidden="true" width="138" height="42" />
     </a>
-
     <nav class="main-nav" aria-label="Principal">
       <a href="index.html" class="is-active" aria-current="page">Inicio</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html">Identidad</a>
-      <a href="filosofia.html">Filosofía</a>
-      <a href="adquisiciones.html">Adquisiciones</a>
+      <a href="vehiculos.html">Vehículos</a>
     </nav>
-
     <div class="header-actions">
-      <a href="#inversores" class="btn btn-accent btn-sm">Área inversores</a>
-      <div class="lang"><a href="#" class="is-active">ES</a><span>|</span><a href="#">EN</a></div>
+      <a href="contacto.html#inversores" class="btn btn-accent btn-sm">Área inversores</a>
+      <div class="lang"><a href="#" class="is-active" aria-current="true">ES</a><span>|</span><a href="#" title="Próximamente">EN</a></div>
       <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Menú lateral (hamburguesa) -->
-  <aside class="drawer" id="drawer" aria-hidden="true">
+  <!-- Menú lateral (hamburguesa): todas las páginas -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menú">
     <button class="drawer-close" aria-label="Cerrar menú">&times;</button>
     <nav>
       <a href="index.html" class="is-active" aria-current="page">Inicio</a>
-      <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html">Identidad</a>
       <a href="filosofia.html">Filosofía</a>
+      <a href="vehiculos.html">Vehículos de inversión</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="compromiso.html">ESG</a>
+      <a href="equipo.html">Equipo</a>
       <a href="adquisiciones.html">Adquisiciones</a>
+      <a href="contacto.html">Contacto</a>
     </nav>
     <div class="drawer-contact">
+      <p>[Dirección], Madrid</p>
       <p><a href="mailto:info@tudominio.com">info@tudominio.com</a></p>
       <p><a href="tel:+34000000000">+34 000 000 000</a></p>
     </div>
-    <a href="#inversores" class="btn btn-accent">Área inversores</a>
+    <a href="contacto.html#inversores" class="btn btn-accent">Área inversores</a>
   </aside>
   <div class="drawer-backdrop"></div>
 
-  <main>
+  <main id="contenido">
     <!-- ============ PORTADA ============
-         Única sección de la página de inicio: a pantalla completa, sin nada debajo.
-         Secuencia animada de 3 planos de fachadas clásicas de viviendas de Madrid a pleno sol (fotos de Pexels, licencia libre),
-         con movimiento lento de cámara y fundidos, en bucle.
-         Para poner un vídeo .mp4 propio: sustituye el bloque .kb por
+         Única sección de la página de inicio: a pantalla completa, sin nada debajo (como Impar).
+         Secuencia de 3 planos de fachadas clásicas de Madrid a pleno sol (Pexels, licencia libre), en bucle.
+         Para poner un vídeo propio: sustituye el bloque .kb por
          <video class="video-hero__media" autoplay muted loop playsinline src="assets/video/portada.mp4"></video> -->
-    <section class="video-hero">
+    <section class="video-hero" aria-label="Fachadas clásicas de Madrid">
+      <h1 class="sr-only">Insula Private Equity</h1>
       <div class="kb" aria-hidden="true">
         <div class="kb__shot kb__shot--1" style="background-image:url('https://images.pexels.com/photos/19555630/pexels-photo-19555630.jpeg?auto=compress&cs=tinysrgb&w=2400')"></div>
         <div class="kb__shot kb__shot--2" style="background-image:url('https://images.pexels.com/photos/11092356/pexels-photo-11092356.jpeg?auto=compress&cs=tinysrgb&w=2400')"></div>
@@ -80,6 +95,6 @@
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
   </a>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

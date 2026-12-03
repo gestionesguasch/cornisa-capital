@@ -4,113 +4,160 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Adquisiciones | Insula</title>
-  <meta name="description" content="Presenta tu edificio a Insula. Estudiamos oportunidades de inversión inmobiliaria en el centro de Madrid." />
+  <meta name="description" content="Presenta tu edificio a Insula. Compramos edificios residenciales y de uso mixto en Madrid, con discreción y rapidez." />
+  <link rel="canonical" href="https://insula.pages.dev/adquisiciones" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Insula Private Equity" />
+  <meta property="og:title" content="Adquisiciones | Insula" />
+  <meta property="og:description" content="Presenta tu edificio a Insula. Compramos edificios residenciales y de uso mixto en Madrid, con discreción y rapidez." />
+  <meta property="og:url" content="https://insula.pages.dev/adquisiciones" />
+  <meta property="og:image" content="https://images.pexels.com/photos/35251075/pexels-photo-35251075.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
 
-  <!-- Tipografías: Cormorant Garamond (titulares y logo) + Inter (texto) -->
+  <!-- Tipografías: Cormorant Garamond (titulares) + Poppins (texto, la misma del logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1695508074800-f4ab117a1399?w=2400&q=80&auto=format&fit=crop" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="https://images.pexels.com/photos/35251075/pexels-photo-35251075.jpeg?auto=compress&cs=tinysrgb&w=2400" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
 
   <!-- ============ CABECERA (igual en todas las páginas) ============ -->
-  <header class="site-header" id="top">
-    <a href="index.html" class="brand" aria-label="Insula, inicio">
-      <img src="assets/brand/logo-horizontal-white.svg" alt="Insula" class="brand-light" />
-      <img src="assets/brand/logo-horizontal.svg" alt="" class="brand-dark" aria-hidden="true" />
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Insula Private Equity, inicio">
+      <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" class="brand-light" width="170" height="52" />
+      <img src="assets/brand/logo-stacked.svg" alt="" class="brand-dark" aria-hidden="true" width="138" height="42" />
     </a>
-
     <nav class="main-nav" aria-label="Principal">
       <a href="index.html">Inicio</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html">Identidad</a>
-      <a href="filosofia.html">Filosofía</a>
-      <a href="adquisiciones.html" class="is-active" aria-current="page">Adquisiciones</a>
+      <a href="vehiculos.html">Vehículos</a>
     </nav>
-
     <div class="header-actions">
-      <a href="#inversores" class="btn btn-accent btn-sm">Área inversores</a>
-      <div class="lang"><a href="#" class="is-active">ES</a><span>|</span><a href="#">EN</a></div>
+      <a href="contacto.html#inversores" class="btn btn-accent btn-sm">Área inversores</a>
+      <div class="lang"><a href="#" class="is-active" aria-current="true">ES</a><span>|</span><a href="#" title="Próximamente">EN</a></div>
       <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Menú lateral (hamburguesa) -->
-  <aside class="drawer" id="drawer" aria-hidden="true">
+  <!-- Menú lateral (hamburguesa): todas las páginas -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menú">
     <button class="drawer-close" aria-label="Cerrar menú">&times;</button>
     <nav>
       <a href="index.html">Inicio</a>
-      <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html">Identidad</a>
       <a href="filosofia.html">Filosofía</a>
+      <a href="vehiculos.html">Vehículos de inversión</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="compromiso.html">ESG</a>
+      <a href="equipo.html">Equipo</a>
       <a href="adquisiciones.html" class="is-active" aria-current="page">Adquisiciones</a>
+      <a href="contacto.html">Contacto</a>
     </nav>
     <div class="drawer-contact">
+      <p>[Dirección], Madrid</p>
       <p><a href="mailto:info@tudominio.com">info@tudominio.com</a></p>
       <p><a href="tel:+34000000000">+34 000 000 000</a></p>
     </div>
-    <a href="#inversores" class="btn btn-accent">Área inversores</a>
+    <a href="contacto.html#inversores" class="btn btn-accent">Área inversores</a>
   </aside>
   <div class="drawer-backdrop"></div>
 
-  <main>
-    <!-- ============ CABECERA DE PÁGINA ============ -->
-    <section class="hero hero--page">
-      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1695508074800-f4ab117a1399?w=2400&q=80&auto=format&fit=crop')"></div>
-      <div class="hero-overlay"></div>
-      <h1 class="hero-title reveal">ADQUISICIONES</h1>
-      <p class="hero-sub reveal">Buscamos edificios con potencial</p>
+  <main id="contenido">
+    <!-- ============ CABECERA DE PÁGINA (pantalla completa) ============ -->
+    <section class="page-hero ">
+      <div class="bg" style="background-image:url('https://images.pexels.com/photos/35251075/pexels-photo-35251075.jpeg?auto=compress&cs=tinysrgb&w=2400');background-position:center"></div>
+      <div class="shade"></div>
+      <h1 class="display">ADQUISICIONES</h1>
+      <p class="hero-sub">Estudiamos edificios con potencial en Madrid. Respuesta rápida, confidencialidad y capacidad de cierre.</p>
+      <span class="scroll-cue" aria-hidden="true"></span>
     </section>
 
-    <!-- ============ QUÉ BUSCAMOS ============ -->
-    <section class="intro">
-      <h2 class="intro-title reveal">¿TIENES <em>UN EDIFICIO?</em></h2>
-      <p class="intro-text reveal">Estudiamos nuevas oportunidades en el centro de Madrid. Si tienes un edificio o un activo
-        que encaje con nuestros criterios, envíanos la información y la analizaremos con discreción.</p>
-      <div class="criteria">
-        <div class="criterion reveal">
+    <section class="section section--light center">
+      <p class="eyebrow reveal">Qué buscamos</p>
+      <h2 class="section-title reveal">CRITERIOS <em>DE INVERSIÓN</em></h2>
+      <div class="cards cards--4" style="text-align:left">
+        <article class="card reveal">
           <h3>Edificios completos</h3>
-          <p>Inmuebles residenciales o de uso mixto, preferiblemente de un único propietario.</p>
-        </div>
-        <div class="criterion reveal">
+          <p>Residenciales o de uso mixto, preferiblemente de un único propietario o de una comunidad de herederos.</p>
+        </article>
+        <article class="card reveal d1">
           <h3>Ubicaciones consolidadas</h3>
-          <p>Barrios céntricos y con demanda estable de Madrid.</p>
-        </div>
-        <div class="criterion reveal">
-          <h3>Potencial de rehabilitación</h3>
-          <p>Edificios con valor arquitectónico que ganen con una reforma integral.</p>
-        </div>
+          <p>Barrios céntricos de Madrid con demanda estable: Chamberí, Salamanca, Centro, Retiro, Chamartín.</p>
+        </article>
+        <article class="card reveal d2">
+          <h3>Potencial de transformación</h3>
+          <p>Inmuebles con valor arquitectónico que ganen con una rehabilitación integral.</p>
+        </article>
+        <article class="card reveal d3">
+          <h3>Discreción y rapidez</h3>
+          <p>Respuesta en pocos días, confidencialidad total y capacidad de cierre con fondos propios.</p>
+        </article>
       </div>
-      <div class="intro-cta reveal">
-        <a href="mailto:info@tudominio.com?subject=Presentar%20activo" class="btn btn-navy">Presentar activo</a>
+    </section>
+
+    <section class="section section--paper">
+      <div class="narrow center">
+        <p class="eyebrow reveal">Cómo funciona</p>
+        <h2 class="section-title reveal">DEL PRIMER CONTACTO <em>A LA FIRMA</em></h2>
       </div>
+      <ol class="steps reveal">
+        <li><div><strong>Nos envías la información básica</strong>Dirección, superficie aproximada, uso actual y situación del edificio.</div></li>
+        <li><div><strong>Primera respuesta en pocos días</strong>Te decimos si encaja con nuestros criterios y qué documentación necesitamos.</div></li>
+        <li><div><strong>Visita y oferta</strong>Visitamos el inmueble, analizamos la documentación y presentamos una oferta por escrito.</div></li>
+        <li><div><strong>Due diligence y cierre</strong>Revisión técnica y legal con plazos claros hasta la firma ante notario.</div></li>
+      </ol>
+    </section>
+
+    <section class="section section--light" id="formulario">
+      <div class="narrow center">
+        <h2 class="section-title reveal">PRESENTA <em>TU ACTIVO</em></h2>
+      </div>
+      <form class="form reveal" data-mailto="info@tudominio.com" data-subject="Presentar activo">
+        <label>Nombre *<input type="text" name="nombre" data-label="Nombre" required /></label>
+        <label>Email *<input type="email" name="email" data-label="Email" required /></label>
+        <label>Teléfono *<input type="tel" name="telefono" data-label="Teléfono" required /></label>
+        <label>Relación con el activo<select name="relacion" data-label="Relación con el activo"><option>Propietario</option><option>Intermediario</option><option>Asesor</option><option>Otro</option></select></label>
+        <label class="full">Dirección del inmueble *<input type="text" name="direccion" data-label="Dirección del inmueble" required /></label>
+        <label>Superficie aproximada (m²)<input type="text" name="superficie" data-label="Superficie aproximada (m²)" /></label>
+        <label>Uso actual<select name="uso" data-label="Uso actual"><option>Residencial</option><option>Uso mixto</option><option>Oficinas</option><option>Otro</option></select></label>
+        <label class="full">Comentarios<textarea name="mensaje" data-label="Comentarios"></textarea></label>
+        <label class="check full"><input type="checkbox" required /> He leído y acepto la <a href="privacidad.html">política de privacidad</a>.</label>
+        <div class="form-actions"><button type="submit" class="btn btn-navy">Enviar activo</button><p class="form-msg" role="status"></p></div>
+      </form>
     </section>
   </main>
 
   <!-- ============ PIE (igual en todas las páginas interiores) ============ -->
-  <footer class="site-footer" id="contacto">
+  <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/brand/logo-stacked-white.svg" alt="Insula" />
-        <p>Private equity inmobiliario</p>
+        <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" width="170" height="52" loading="lazy" />
+        <p>Private equity inmobiliario.<br />Activos residenciales en Madrid.</p>
       </div>
       <ul class="footer-links strong">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
         <li><a href="identidad.html">Identidad</a></li>
         <li><a href="filosofia.html">Filosofía</a></li>
-        <li><a href="adquisiciones.html">Adquisiciones</a></li>
+        <li><a href="vehiculos.html">Vehículos de inversión</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
       </ul>
-      <ul class="footer-links">
-        <li><a href="#">Aviso legal</a></li>
-        <li><a href="#">Privacidad y cookies</a></li>
-        <li><a href="#">Canal de denuncias</a></li>
+      <ul class="footer-links strong">
+        <li><a href="compromiso.html">ESG</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="adquisiciones.html">Adquisiciones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
       </ul>
       <div class="footer-contact">
         <h4>Contacto</h4>
@@ -119,13 +166,14 @@
         <p><a href="tel:+34000000000">+34 000 000 000</a></p>
       </div>
       <ul class="footer-links">
-        <li><a href="#">LinkedIn</a></li>
-        <li><a href="#">Instagram</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad y cookies</a></li>
+        <li><a href="#" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
     <div class="footer-bottom">
-      <p>Insula · [Razón social y datos de registro]</p>
-      <p>&copy; <span id="year"></span> Insula. Todos los derechos reservados.</p>
+      <p>Insula · [Razón social, CIF y datos registrales]</p>
+      <p>&copy; <span id="year">2026</span> Insula. Todos los derechos reservados.</p>
     </div>
   </footer>
 
@@ -133,6 +181,6 @@
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
   </a>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

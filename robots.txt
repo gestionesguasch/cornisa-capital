@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://insula.pages.dev/sitemap.xml

@@ -1,0 +1,6 @@
+# Cabeceras para Cloudflare Pages: caché larga para logos, estilos y scripts
+/assets/*
+  Cache-Control: public, max-age=86400
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

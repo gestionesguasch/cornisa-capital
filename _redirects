@@ -1,0 +1,4 @@
+# Redirecciones para Cloudflare Pages
+/nosotros   /identidad   301
+/contact    /contacto    301
+/esg        /compromiso  301

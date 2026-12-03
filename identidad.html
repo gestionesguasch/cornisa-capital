@@ -4,140 +4,151 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Identidad | Insula</title>
-  <meta name="description" content="Insula, firma de private equity que invierte en activos inmobiliarios en Madrid. Rehabilitamos edificios singulares para convertirlos en patrimonio duradero." />
+  <meta name="description" content="Quiénes somos: una firma independiente de private equity especializada en activos inmobiliarios residenciales en Madrid." />
+  <link rel="canonical" href="https://insula.pages.dev/identidad" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Insula Private Equity" />
+  <meta property="og:title" content="Identidad | Insula" />
+  <meta property="og:description" content="Quiénes somos: una firma independiente de private equity especializada en activos inmobiliarios residenciales en Madrid." />
+  <meta property="og:url" content="https://insula.pages.dev/identidad" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
 
-  <!-- Tipografías: Cormorant Garamond (titulares y logo) + Inter (texto) -->
+  <!-- Tipografías: Cormorant Garamond (titulares) + Poppins (texto, la misma del logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=2400&q=80&auto=format&fit=crop" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
 
   <!-- ============ CABECERA (igual en todas las páginas) ============ -->
-  <header class="site-header" id="top">
-    <a href="index.html" class="brand" aria-label="Insula, inicio">
-      <img src="assets/brand/logo-horizontal-white.svg" alt="Insula" class="brand-light" />
-      <img src="assets/brand/logo-horizontal.svg" alt="" class="brand-dark" aria-hidden="true" />
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Insula Private Equity, inicio">
+      <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" class="brand-light" width="170" height="52" />
+      <img src="assets/brand/logo-stacked.svg" alt="" class="brand-dark" aria-hidden="true" width="138" height="42" />
     </a>
-
     <nav class="main-nav" aria-label="Principal">
       <a href="index.html">Inicio</a>
       <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html" class="is-active" aria-current="page">Identidad</a>
-      <a href="filosofia.html">Filosofía</a>
-      <a href="adquisiciones.html">Adquisiciones</a>
+      <a href="vehiculos.html">Vehículos</a>
     </nav>
-
     <div class="header-actions">
-      <a href="#inversores" class="btn btn-accent btn-sm">Área inversores</a>
-      <div class="lang"><a href="#" class="is-active">ES</a><span>|</span><a href="#">EN</a></div>
+      <a href="contacto.html#inversores" class="btn btn-accent btn-sm">Área inversores</a>
+      <div class="lang"><a href="#" class="is-active" aria-current="true">ES</a><span>|</span><a href="#" title="Próximamente">EN</a></div>
       <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Menú lateral (hamburguesa) -->
-  <aside class="drawer" id="drawer" aria-hidden="true">
+  <!-- Menú lateral (hamburguesa): todas las páginas -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menú">
     <button class="drawer-close" aria-label="Cerrar menú">&times;</button>
     <nav>
       <a href="index.html">Inicio</a>
-      <a href="proyectos.html">Proyectos</a>
       <a href="identidad.html" class="is-active" aria-current="page">Identidad</a>
       <a href="filosofia.html">Filosofía</a>
+      <a href="vehiculos.html">Vehículos de inversión</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="compromiso.html">ESG</a>
+      <a href="equipo.html">Equipo</a>
       <a href="adquisiciones.html">Adquisiciones</a>
+      <a href="contacto.html">Contacto</a>
     </nav>
     <div class="drawer-contact">
+      <p>[Dirección], Madrid</p>
       <p><a href="mailto:info@tudominio.com">info@tudominio.com</a></p>
       <p><a href="tel:+34000000000">+34 000 000 000</a></p>
     </div>
-    <a href="#inversores" class="btn btn-accent">Área inversores</a>
+    <a href="contacto.html#inversores" class="btn btn-accent">Área inversores</a>
   </aside>
   <div class="drawer-backdrop"></div>
 
-  <main>
-    <!-- ============ CABECERA DE PÁGINA ============ -->
-    <section class="hero hero--page">
-      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=2400&q=80&auto=format&fit=crop')"></div>
-      <div class="hero-overlay"></div>
-      <h1 class="hero-title reveal">IDENTIDAD</h1>
-      <p class="hero-sub reveal">Private equity inmobiliario</p>
+  <main id="contenido">
+    <!-- ============ CABECERA DE PÁGINA (pantalla completa) ============ -->
+    <section class="page-hero page-hero--split">
+      <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1680773525468-eda783c5bfe7?w=2400&q=80&auto=format&fit=crop');background-position:center"></div>
+      <div class="shade"></div>
+      <h1 class="display">IDENTIDAD</h1>
+      <p class="hero-sub">Somos una firma independiente de private equity especializada en activos inmobiliarios en Madrid. Identificamos, adquirimos y transformamos edificios con potencial para convertirlos en patrimonio de valor duradero.</p>
+      <span class="scroll-cue" aria-hidden="true"></span>
     </section>
 
-    <!-- ============ QUIÉNES SOMOS ============ -->
-    <section class="manifesto">
-      <h2 class="manifesto-title reveal">
-        EL OFICIO <em>DE LO SINGULAR,</em><br />
-        CONVERTIDO <em>EN PATRIMONIO</em>
-      </h2>
-      <div class="manifesto-grid">
-        <figure class="manifesto-img reveal">
-          <img src="https://images.unsplash.com/photo-1646092970097-63189b03f9de?w=1400&q=80&auto=format&fit=crop" alt="Luz natural proyectada sobre una pared" loading="lazy" />
-        </figure>
-        <div class="manifesto-text reveal">
-          <p>Somos una firma madrileña de private equity que invierte en activos inmobiliarios, especialmente en edificios con historia.
-            Buscamos, compramos y rehabilitamos inmuebles singulares en los barrios más consolidados de la ciudad.</p>
-          <p>Tratamos cada edificio como una pieza única. Unimos el rigor del análisis financiero con el cuidado
-            de quien restaura, para que cada proyecto equilibre rentabilidad, belleza y permanencia en el tiempo.</p>
+    <!-- ============ MANIFIESTO ============ -->
+    <section class="section section--light">
+      <h2 class="section-title manifesto-title reveal">EL CRITERIO DE LO SINGULAR, <em>CONVERTIDO EN VALOR</em></h2>
+      <div class="split">
+        <figure class="split__media reveal"><img src="https://images.unsplash.com/photo-1646092970097-63189b03f9de?w=1400&q=80&auto=format&fit=crop" alt="Luz natural entrando sobre una pared clásica" loading="lazy" /></figure>
+        <div class="split__text reveal d1">
+          <h2 class="section-title">UN SOCIO <em>PARA CADA ACTIVO</em></h2>
+          <p>Invertimos capital propio y de nuestros socios en edificios residenciales de los barrios más consolidados de Madrid. Cada operación se analiza como una inversión independiente, con su propia tesis, su presupuesto y su calendario.</p>
+          <p>Combinamos la disciplina financiera del private equity con el conocimiento del producto inmobiliario: sabemos qué comprar, cómo transformarlo y cuándo es el momento de desinvertir.</p>
+          <a href="filosofia.html" class="link-arrow">Nuestra filosofía</a>
         </div>
       </div>
     </section>
 
     <!-- ============ CIFRAS ============
          CIFRAS DE EJEMPLO: sustitúyelas por las reales o elimina esta sección antes de publicar. -->
-    <section class="stats" id="cifras">
-      <div class="stat reveal">
-        <p class="stat-num"><span class="count" data-to="120">0</span><sup>+</sup></p>
-        <p class="stat-unit">MM €</p>
-        <p class="stat-label">Volumen invertido</p>
-      </div>
-      <div class="stat reveal">
-        <p class="stat-num"><span class="count" data-to="14">0</span></p>
-        <p class="stat-unit">edificios</p>
-        <p class="stat-label">Rehabilitados</p>
-      </div>
-      <div class="stat reveal">
-        <p class="stat-num"><span class="count" data-to="32">0</span>k</p>
-        <p class="stat-unit">m²</p>
-        <p class="stat-label">Superficie gestionada</p>
+    <section class="stats" aria-label="Cifras">
+      <div class="stat reveal"><p class="stat-num"><span class="count" data-to="120">120</span><sup>+</sup></p><p class="stat-unit">MM €</p><p class="stat-label">Activos gestionados</p></div>
+      <div class="stat reveal d1"><p class="stat-num"><span class="count" data-to="14">14</span></p><p class="stat-unit">edificios</p><p class="stat-label">Operaciones realizadas</p></div>
+      <div class="stat reveal d2"><p class="stat-num"><span class="count" data-to="32">32</span>k</p><p class="stat-unit">m²</p><p class="stat-label">Superficie transformada</p></div>
+    </section>
+
+    <!-- ============ PERSPECTIVA ============ -->
+    <section class="section section--paper center">
+      <p class="eyebrow reveal">Perspectiva</p>
+      <h2 class="section-title reveal">TRANSFORMACIÓN</h2>
+      <p class="lead reveal" style="margin-top:26px">Convertimos edificios infrautilizados en viviendas de calidad: recuperamos su fachada y sus elementos originales,
+        renovamos instalaciones y eficiencia energética y los adaptamos a cómo se vive hoy en Madrid.</p>
+      <div class="triptych">
+        <figure class="reveal"><img src="https://images.pexels.com/photos/16111922/pexels-photo-16111922.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Fachada de ladrillo de un edificio clásico de Madrid" loading="lazy" /></figure>
+        <figure class="reveal d1"><img src="https://images.pexels.com/photos/8482646/pexels-photo-8482646.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Técnico revisando planos durante una rehabilitación" loading="lazy" /></figure>
+        <figure class="reveal d2"><img src="https://images.pexels.com/photos/8143672/pexels-photo-8143672.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Vivienda rehabilitada con suelo de madera en espiga" loading="lazy" /></figure>
       </div>
     </section>
 
-    <!-- ============ EQUIPO ============ -->
-    <section class="team" id="equipo">
-      <div class="team-bg" style="background-image:url('https://images.unsplash.com/photo-1758519288480-1489c17b1519?w=2400&q=80&auto=format&fit=crop')"></div>
-      <div class="team-overlay"></div>
-      <div class="team-content reveal">
+    <section class="band">
+      <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1758519288480-1489c17b1519?w=2400&q=80&auto=format&fit=crop');background-position:center"></div>
+      <div class="shade"></div>
+      <div class="band__content reveal">
         <h2 class="section-title light">EQUIPO</h2>
-        <p>Un equipo fundador con amplia trayectoria en banca, seguros y promoción inmobiliaria,
-          que conoce a fondo el mercado residencial de Madrid.</p>
-        <a href="#contacto" class="btn btn-accent">Contacta con nosotros</a>
+        <p>Un equipo fundador con trayectoria en banca de inversión, gestión de patrimonios y promoción inmobiliaria, que conoce a fondo el mercado residencial de Madrid.</p>
+        <a href="equipo.html" class="btn btn-ghost">Conoce al equipo</a>
       </div>
     </section>
   </main>
 
   <!-- ============ PIE (igual en todas las páginas interiores) ============ -->
-  <footer class="site-footer" id="contacto">
+  <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/brand/logo-stacked-white.svg" alt="Insula" />
-        <p>Private equity inmobiliario</p>
+        <img src="assets/brand/logo-stacked-white.svg" alt="Insula Private Equity" width="170" height="52" loading="lazy" />
+        <p>Private equity inmobiliario.<br />Activos residenciales en Madrid.</p>
       </div>
       <ul class="footer-links strong">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
         <li><a href="identidad.html">Identidad</a></li>
         <li><a href="filosofia.html">Filosofía</a></li>
-        <li><a href="adquisiciones.html">Adquisiciones</a></li>
+        <li><a href="vehiculos.html">Vehículos de inversión</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
       </ul>
-      <ul class="footer-links">
-        <li><a href="#">Aviso legal</a></li>
-        <li><a href="#">Privacidad y cookies</a></li>
-        <li><a href="#">Canal de denuncias</a></li>
+      <ul class="footer-links strong">
+        <li><a href="compromiso.html">ESG</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="adquisiciones.html">Adquisiciones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
       </ul>
       <div class="footer-contact">
         <h4>Contacto</h4>
@@ -146,13 +157,14 @@
         <p><a href="tel:+34000000000">+34 000 000 000</a></p>
       </div>
       <ul class="footer-links">
-        <li><a href="#">LinkedIn</a></li>
-        <li><a href="#">Instagram</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad y cookies</a></li>
+        <li><a href="#" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
     <div class="footer-bottom">
-      <p>Insula · [Razón social y datos de registro]</p>
-      <p>&copy; <span id="year"></span> Insula. Todos los derechos reservados.</p>
+      <p>Insula · [Razón social, CIF y datos registrales]</p>
+      <p>&copy; <span id="year">2026</span> Insula. Todos los derechos reservados.</p>
     </div>
   </footer>
 
@@ -160,6 +172,6 @@
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
   </a>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
