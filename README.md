@@ -49,6 +49,10 @@ La cabecera, el menú y el pie son iguales en todas las páginas: se generan con
 4. Framework preset: **None**. Build command: vacío. Build output directory: `/`.
 5. **Save and Deploy**. Cada cambio que subas a `main` en GitHub vuelve a publicar la web sola.
 
+Si algún día Cloudflare deja de publicar los cambios (aviso "disconnected from your Git account"), entra en
+GitHub → Settings → Applications → Cloudflare Workers and Pages → Configure, y comprueba que en **Repository access**
+está marcado `cornisa-capital`.
+
 Cloudflare quita el `.html` de las direcciones (`/proyectos` en vez de `/proyectos.html`) y usa `404.html` automáticamente.
 
 ## Qué personalizar antes de publicar
