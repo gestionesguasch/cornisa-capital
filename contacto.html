@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contacto | Insula</title>
   <meta name="description" content="Contacta con Insula: inversores, propietarios y colaboradores. Oficina en Madrid." />
-  <link rel="canonical" href="https://insula.pages.dev/contacto" />
-  <link rel="alternate" hreflang="es" href="https://insula.pages.dev/contacto" />
-  <link rel="alternate" hreflang="en" href="https://insula.pages.dev/en/contacto" />
+  <link rel="canonical" href="https://insulacapital.pages.dev/contacto" />
+  <link rel="alternate" hreflang="es" href="https://insulacapital.pages.dev/contacto" />
+  <link rel="alternate" hreflang="en" href="https://insulacapital.pages.dev/en/contacto" />
   <meta name="theme-color" content="#0b1f3a" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Insula Private Equity" />
   <meta property="og:title" content="Contacto | Insula" />
   <meta property="og:description" content="Contacta con Insula: inversores, propietarios y colaboradores. Oficina en Madrid." />
-  <meta property="og:url" content="https://insula.pages.dev/contacto" />
+  <meta property="og:url" content="https://insulacapital.pages.dev/contacto" />
   <meta property="og:image" content="https://images.pexels.com/photos/5520322/pexels-photo-5520322.jpeg?auto=compress&cs=tinysrgb&w=1200" />
   <meta property="og:locale" content="es_ES" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -25,7 +25,7 @@
   <link rel="preload" as="image" href="https://images.pexels.com/photos/5520322/pexels-photo-5520322.jpeg?auto=compress&cs=tinysrgb&w=2400" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
+<body class="light-top">
   <a href="#contenido" class="skip-link">Saltar al contenido</a>
 
   <!-- ============ CABECERA (igual en todas las páginas) ============ -->
@@ -73,20 +73,20 @@
   <div class="drawer-backdrop"></div>
 
   <main id="contenido">
-    <section class="page-hero">
-      <div class="bg" style="background-image:url('https://images.pexels.com/photos/5520322/pexels-photo-5520322.jpeg?auto=compress&cs=tinysrgb&w=2400')"></div>
-      <div class="shade"></div>
-      <h1 class="display">CONTACTO</h1>
-      <p class="contact-lines">[Dirección], Madrid<br /><a href="mailto:info@tudominio.com">info@tudominio.com</a> · <a href="tel:+34000000000">+34 000 000 000</a></p>
-      <span class="scroll-cue" aria-hidden="true"></span>
-    </section>
-
-    <section class="section section--light" id="inversores">
-      <div class="narrow center">
-        <p class="eyebrow reveal">Escríbenos</p>
-        <h2 class="section-title reveal">HABLEMOS</h2>
-        <p class="lead reveal" style="margin:24px auto 0">¿Eres inversor y quieres conocer nuestras próximas operaciones? ¿Necesitas acceso al área de inversores? Déjanos tus datos y te contactaremos.</p>
+    <!-- Contacto: datos a la izquierda (azul) y formulario a la derecha, en la primera pantalla -->
+    <section class="contact-split" id="inversores">
+      <div class="contact-split__info">
+        <p class="eyebrow light">Oficina en Madrid</p>
+        <h1 class="display">CONTACTO</h1>
+        <dl>
+          <div><dt>Dirección</dt><dd>[Dirección], Madrid</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@tudominio.com">info@tudominio.com</a></dd></div>
+          <div><dt>Teléfono</dt><dd><a href="tel:+34000000000">+34 000 000 000</a></dd></div>
+        </dl>
       </div>
+      <div class="contact-split__form">
+        <h2 class="section-title">HABLEMOS</h2>
+        <p class="lead">¿Eres inversor y quieres conocer nuestras próximas operaciones? ¿Necesitas acceso al área de inversores? Déjanos tus datos y te contactaremos.</p>
       <form class="form reveal" data-mailto="info@tudominio.com" data-subject="Contacto desde la web" data-sent="Se abrirá tu correo con el mensaje preparado. Solo tienes que enviarlo.">
         <label>Nombre *<input type="text" name="nombre" data-label="Nombre" required /></label>
         <label>Email *<input type="email" name="email" data-label="Email" required /></label>
@@ -96,16 +96,13 @@
         <label class="check full"><input type="checkbox" required /> He leído y acepto la <a href="privacidad.html">política de privacidad</a>.</label>
         <div class="form-actions"><button type="submit" class="btn btn-navy">Enviar mensaje</button><p class="form-msg" role="status"></p></div>
       </form>
+      </div>
     </section>
 
-    <section class="band">
-      <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1695508074800-f4ab117a1399?w=2400&q=80&auto=format&fit=crop');background-position:center"></div>
-      <div class="shade"></div>
-      <div class="band__content reveal">
-        <p class="eyebrow light">Adquisiciones</p>
-        <h2 class="section-title light">ACTIVOS <em>CON POTENCIAL</em></h2>
-        <p>Estamos siempre abiertos a estudiar nuevas oportunidades. Si tienes un edificio que pueda encajar con nuestros criterios, cuéntanoslo.</p>
-        <a href="adquisiciones.html" class="btn btn-ghost">Presentar activo</a>
+    <section class="cta-strip">
+      <div class="cta-strip__inner reveal">
+        <div><h2 class="section-title light">ACTIVOS <em>CON POTENCIAL</em></h2><p>Estamos siempre abiertos a estudiar nuevas oportunidades. Si tienes un edificio que pueda encajar con nuestros criterios, cuéntanoslo.</p></div>
+        <a href="adquisiciones.html" class="btn btn-outline">Presentar activo</a>
       </div>
     </section>
   </main>

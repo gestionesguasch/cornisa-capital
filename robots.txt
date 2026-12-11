@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://insula.pages.dev/sitemap.xml
+Sitemap: https://insulacapital.pages.dev/sitemap.xml

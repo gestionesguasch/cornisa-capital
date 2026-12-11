@@ -41,11 +41,11 @@ cornisa-capital/          ← carpeta del repositorio
 
 La cabecera, el menú y el pie son iguales en todas las páginas: se generan con un script, así que si cambias uno a mano, cámbialo en todos los archivos.
 
-## Publicar en Cloudflare Pages (insula.pages.dev)
+## Publicar en Cloudflare Pages (insulacapital.pages.dev)
 
 1. Entra en dash.cloudflare.com → **Workers & Pages → Create → Pages → Connect to Git**.
 2. Elige el repositorio `cornisa-capital` de GitHub.
-3. Project name: **insula** (esto da la dirección `insula.pages.dev`; si el nombre ya está cogido, Cloudflare añade letras).
+3. Project name: **insulacapital** (da la dirección `insulacapital.pages.dev`; `insula.pages.dev` ya estaba cogido).
 4. Framework preset: **None**. Build command: vacío. Build output directory: `/`.
 5. **Save and Deploy**. Cada cambio que subas a `main` en GitHub vuelve a publicar la web sola.
 
