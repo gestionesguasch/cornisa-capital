@@ -531,3 +531,119 @@ p { line-height: 1.75; }
   .carousel__item { flex-basis: 82%; }
   .carousel__btn { display: none; }
 }
+
+/* =========================================================
+   Cabeceras distintas por apartado (para que no todas sean iguales)
+   ========================================================= */
+/* Páginas que empiezan en claro: cabecera siempre en versión clara */
+body.light-top .site-header { background: rgba(244, 241, 235, .96); }
+
+/* 1 · Texto + foto vertical (Identidad, ESG) */
+.ph-split { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; min-height: 100svh; background: var(--paper); }
+.ph-split__text { display: flex; flex-direction: column; justify-content: center; padding: 150px var(--pad-x) 80px; }
+.ph-split__text .display { font-size: clamp(52px, 7vw, 116px); color: var(--navy); margin: 6px 0 30px; }
+.ph-split__text .lead { max-width: 500px; }
+.ph-split__media { margin: 0; position: relative; overflow: hidden; }
+.ph-split__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: hero-zoom 9s var(--ease) both; }
+.ph-split--reverse .ph-split__media { order: -1; }
+.ph-split__text > * { animation: rise 1.2s var(--ease) both; }
+.ph-split__text > :nth-child(2) { animation-delay: .1s; } .ph-split__text > :nth-child(3) { animation-delay: .2s; }
+
+/* 2 · Solo tipografía (Proyectos, Equipo) */
+.ph-text { padding: clamp(170px, 18vw, 230px) var(--pad-x) clamp(40px, 5vw, 60px); background: var(--paper); }
+.ph-text__inner {
+  display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end;
+  max-width: 1400px; margin: 0 auto; padding-bottom: 40px; border-bottom: 1px solid rgba(11, 31, 58, .18);
+}
+.ph-text .display { font-size: clamp(64px, 11vw, 176px); color: var(--navy); line-height: .9; }
+.ph-text .lead { margin: 0 0 12px; }
+.ph-text__inner > * { animation: rise 1.2s var(--ease) both; }
+.ph-text__inner > :nth-child(2) { animation-delay: .15s; }
+.filters--left { justify-content: flex-start; max-width: 1400px; margin: 34px auto 0; }
+
+/* 3 · Azul marino con ideas clave (Vehículos) */
+.ph-navy { background: var(--navy); color: var(--white); padding: clamp(170px, 16vw, 210px) var(--pad-x) clamp(80px, 9vw, 120px); position: relative; overflow: hidden; }
+.ph-navy::after {
+  content: "I"; position: absolute; right: -2vw; bottom: -14vw; font-family: var(--serif); font-size: 60vw; line-height: 1;
+  color: rgba(255, 255, 255, .035); pointer-events: none;
+}
+.ph-navy__inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(40px, 7vw, 120px); align-items: end; max-width: 1400px; margin: 0 auto; }
+.ph-navy .display { font-size: clamp(48px, 6.4vw, 104px); margin: 6px 0 28px; }
+.ph-navy .lead { color: rgba(255, 255, 255, .85); max-width: 560px; }
+.ph-navy__facts { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2); }
+.ph-navy__facts li { display: grid; grid-template-columns: 56px 1fr; padding: 22px 0; border-bottom: 1px solid rgba(255, 255, 255, .2); }
+.ph-navy__facts span { font-family: var(--serif); font-size: 26px; color: var(--accent-dark); }
+.ph-navy__facts strong { display: block; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; margin-bottom: 4px; }
+.ph-navy__facts div { color: rgba(255, 255, 255, .8); font-size: 15px; line-height: 1.6; }
+.ph-navy__inner > * { animation: rise 1.2s var(--ease) both; }
+.ph-navy__inner > :nth-child(2) { animation-delay: .2s; }
+
+/* 4 · Foto más baja con título abajo a la izquierda (Adquisiciones) */
+.ph-banner { position: relative; height: 72vh; height: 72svh; min-height: 480px; overflow: hidden; color: var(--white); background: var(--navy); }
+.ph-banner .bg { animation: hero-zoom 9s var(--ease) both; }
+.ph-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 31, 58, .5) 0%, rgba(11, 31, 58, 0) 35%, rgba(11, 31, 58, .75) 100%); }
+.ph-banner__text { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: clamp(40px, 6vw, 70px); z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.ph-banner .display { font-size: clamp(48px, 8vw, 128px); line-height: .9; animation: rise 1.2s var(--ease) both; }
+.ph-banner__text p { max-width: 380px; margin: 0; color: rgba(255, 255, 255, .9); animation: rise 1.2s .2s var(--ease) both; }
+
+/* 5 · Gran frase + foto panorámica (Filosofía) */
+.ph-quote { background: var(--paper); text-align: center; padding: clamp(170px, 16vw, 210px) var(--pad-x) 0; }
+.ph-quote .display { font-size: clamp(40px, 5.6vw, 92px); color: var(--navy); max-width: 1200px; margin: 0 auto; animation: rise 1.2s var(--ease) both; }
+.ph-quote__text { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.8vw, 28px); color: var(--slate); max-width: 720px; margin: 26px auto 0; line-height: 1.4; animation: rise 1.2s .15s var(--ease) both; }
+.ph-quote__media { margin: clamp(50px, 6vw, 80px) auto 0; max-width: 1500px; height: 62vh; overflow: hidden; }
+.ph-quote__media img { width: 100%; height: 100%; object-fit: cover; animation: hero-zoom 9s var(--ease) both; }
+.ph-quote + .section { margin-top: 0; }
+
+/* Dos columnas de texto (Filosofía) */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 120px); max-width: 1320px; margin: 0 auto; }
+.duo .section-title { font-size: clamp(30px, 3.4vw, 52px); margin-bottom: 22px; }
+
+/* Llamada a la acción compacta */
+.cta-strip { background: var(--navy-2); color: var(--white); padding: clamp(60px, 7vw, 90px) var(--pad-x); }
+.cta-strip__inner { display: flex; justify-content: space-between; align-items: center; gap: 40px; max-width: 1320px; margin: 0 auto; }
+.cta-strip .section-title { font-size: clamp(30px, 3.4vw, 50px); }
+.cta-strip p { margin: 12px 0 0; max-width: 620px; color: rgba(255, 255, 255, .82); }
+.cta-strip .btn { flex-shrink: 0; }
+
+/* Contacto: datos + formulario */
+.contact-split { display: grid; grid-template-columns: 0.9fr 1.1fr; min-height: 100vh; min-height: 100svh; }
+.contact-split__info { background: var(--navy); color: var(--white); padding: 170px var(--pad-x) 80px; display: flex; flex-direction: column; justify-content: center; }
+.contact-split__info .display { font-size: clamp(48px, 6vw, 96px); margin: 6px 0 46px; }
+.contact-split__info dl { margin: 0; }
+.contact-split__info dl div { padding: 18px 0; border-top: 1px solid rgba(255, 255, 255, .2); }
+.contact-split__info dt { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--mist); }
+.contact-split__info dd { margin: 6px 0 0; font-size: 17px; }
+.contact-split__form { background: var(--paper); padding: 170px var(--pad-x) 80px; display: flex; flex-direction: column; justify-content: center; }
+.contact-split__form .section-title { font-size: clamp(34px, 3.6vw, 56px); }
+.contact-split__form .lead { margin: 18px 0 0; }
+.contact-split__form .form { margin: 34px 0 0; max-width: none; }
+
+@media (max-width: 860px) {
+  .ph-split, .contact-split { grid-template-columns: 1fr; }
+  .ph-split__media { height: 56vh; order: -1; }
+  .ph-split__text { padding: 50px var(--pad-x) 60px; }
+  .ph-split--reverse .ph-split__media { order: -1; }
+  .ph-split__media { margin-top: 76px; }
+  .ph-text__inner, .ph-navy__inner, .duo { grid-template-columns: 1fr; }
+  .ph-banner__text { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .ph-quote__media { height: 44vh; }
+  .cta-strip__inner { flex-direction: column; align-items: flex-start; }
+  .contact-split__info { padding-top: 130px; }
+  .contact-split__form { padding-top: 60px; }
+}
+.ph-split > *, .ph-text__inner > *, .ph-navy__inner > *, .contact-split > *, .duo > * { min-width: 0; }
+@media (max-width: 520px) {
+  .ph-text .display { font-size: 15vw; }
+  .ph-split__text .display, .ph-navy .display, .contact-split__info .display, .ph-banner .display { font-size: 12.5vw; }
+  .ph-quote .display { font-size: 10vw; }
+}
+/* ajustes de tamaño de las cabeceras nuevas */
+.ph-text__inner { grid-template-columns: max-content minmax(260px, 1fr); }
+.ph-text .display { font-size: clamp(64px, 9vw, 150px); }
+.ph-split__text .display { font-size: clamp(48px, 5vw, 92px); }
+@media (max-width: 860px) { .ph-text__inner { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+  .ph-text .display { font-size: 13vw; }
+  .ph-split__text .display, .ph-navy .display, .contact-split__info .display { font-size: 11.5vw; }
+  .ph-banner .display { font-size: 10vw; }
+}
