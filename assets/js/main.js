@@ -8,7 +8,8 @@
   const closeBtn = document.querySelector(".drawer-close");
 
   // 1. Cabecera clara al hacer scroll
-  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 60);
+  const lightTop = document.body.classList.contains("light-top"); // páginas que empiezan sobre fondo claro
+  const onScroll = () => header.classList.toggle("scrolled", lightTop || window.scrollY > 60);
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
