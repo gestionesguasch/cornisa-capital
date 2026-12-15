@@ -832,3 +832,14 @@ html[data-estilo~="brutal"] .cta-strip { background-color: #2b3038; }
 html[data-estilo~="brutal"] .btn-accent { background: #f1f0ec; }
 html[data-estilo~="brutal"] .card { background: #f1f0ec; border: 1px solid rgba(23, 25, 28, .2); border-top: 3px solid var(--navy); }
 html[data-estilo~="brutal"] .member__photo { background: linear-gradient(160deg, #d9d7d2, #bfbcb5); font-family: var(--sans); font-weight: 300; }
+
+/* Inicio, modo brutalista: la foto ocupa todo el ancho del bloque (sin franjas de color a los lados) */
+html[data-estilo~="brutal"] .feature__img,
+html[data-estilo~="brutal"] .feature--reverse .feature__img { left: 0; right: 0; width: 100%; }
+html[data-estilo~="brutal"] .feature__img::after,
+html[data-estilo~="brutal"] .feature--deep .feature__img::after,
+html[data-estilo~="brutal"] .feature--reverse .feature__img::after {
+  transform: none;
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 50%, rgba(17, 19, 22, .62) 0%, rgba(17, 19, 22, .38) 60%, rgba(17, 19, 22, .5) 100%);
+}
