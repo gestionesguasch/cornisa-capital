@@ -851,3 +851,13 @@ html[data-estilo] .ph-text,
 html[data-estilo] .ph-split__text,
 html[data-estilo] .ph-quote,
 html[data-estilo] .contact-split__form { background-image: none; }
+
+/* Área inversores sin recuadro: solo texto y flecha, con subrayado al pasar el ratón */
+html[data-estilo] .header-actions .btn-outline,
+html[data-estilo] .drawer .btn-outline,
+html[data-estilo] .site-header.scrolled .header-actions .btn-outline {
+  border-color: transparent; background: transparent; padding-left: 0; padding-right: 0;
+}
+html[data-estilo] .header-actions .btn-outline:hover,
+html[data-estilo] .drawer .btn-outline:hover { background: transparent; text-decoration: underline; text-underline-offset: 6px; }
+html[data-estilo] .site-header.scrolled .header-actions .btn-outline:hover { color: var(--navy); }
