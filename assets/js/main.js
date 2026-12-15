@@ -124,6 +124,7 @@
   const STYLES = { original: "", a: "grano tinte", b: "estructura", c: "grano tinte estructura monolito" };
   const LABELS = [["original", "Actual"], ["a", "A · Atmósfera"], ["b", "B · Estructura"], ["c", "C · Todo"]];
   if (location.hostname === "insulacapital.pages.dev") return;
+  if (document.documentElement.dataset.estilo) return; // la página ya trae su estilo fijo
   let pick = new URLSearchParams(location.search).get("estilo");
   try { pick = pick || localStorage.getItem("estilo"); } catch (e) {}
   if (!(pick in STYLES)) pick = "c";
