@@ -647,3 +647,107 @@ body.light-top .site-header { background: rgba(244, 241, 235, .96); }
   .ph-split__text .display, .ph-navy .display, .contact-split__info .display { font-size: 11.5vw; }
   .ph-banner .display { font-size: 10vw; }
 }
+
+/* =========================================================
+   PRUEBA DE ESTILO (inspiración retro-futurista / brutalista)
+   Solo se activa si <html data-estilo="..."> tiene la palabra correspondiente:
+     grano      → textura de película sobre toda la web
+     tinte      → fotos teñidas de azul, como una ilustración
+     estructura → líneas finas de plano, etiquetas técnicas, esquinas rectas
+     monolito   → cielo degradado en los bloques azules y motivo de columna doble
+   Sin el atributo, la web se ve exactamente como antes.
+   ========================================================= */
+
+/* --- grano --- */
+html[data-estilo~="grano"] body::after {
+  content: ""; position: fixed; inset: -50%; z-index: 300; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .11; mix-blend-mode: overlay;
+}
+
+/* --- tinte azul en fotos --- */
+html[data-estilo~="tinte"] .kb__shot,
+html[data-estilo~="tinte"] .bg,
+html[data-estilo~="tinte"] .feature__img,
+html[data-estilo~="tinte"] figure img,
+html[data-estilo~="tinte"] .project__img img { filter: saturate(.55) contrast(1.06) brightness(1.02); }
+html[data-estilo~="tinte"] .video-hero__overlay {
+  background: linear-gradient(180deg, rgba(11, 31, 58, .6) 0%, rgba(30, 62, 120, .28) 45%, rgba(11, 31, 58, .45) 100%);
+}
+html[data-estilo~="tinte"] .video-hero__overlay::after,
+html[data-estilo~="tinte"] figure::after,
+html[data-estilo~="tinte"] .project__img::after,
+html[data-estilo~="tinte"] .ph-banner .bg::after,
+html[data-estilo~="tinte"] .page-hero .bg::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; background: #2c5aa0; mix-blend-mode: color; opacity: .42;
+}
+html[data-estilo~="tinte"] figure, html[data-estilo~="tinte"] .project__img { position: relative; }
+
+/* --- estructura (brutalista, técnica) --- */
+html[data-estilo~="estructura"] {
+  --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+html[data-estilo~="estructura"] .btn, html[data-estilo~="estructura"] .filters button,
+html[data-estilo~="estructura"] .whatsapp { border-radius: 0; }
+html[data-estilo~="estructura"] .btn::after { content: "→"; font-size: 14px; letter-spacing: 0; transition: transform .3s; }
+html[data-estilo~="estructura"] .btn:hover::after { transform: translateX(4px); }
+html[data-estilo~="estructura"] .eyebrow,
+html[data-estilo~="estructura"] .feature__sub,
+html[data-estilo~="estructura"] .stat-label,
+html[data-estilo~="estructura"] .specs dt,
+html[data-estilo~="estructura"] .sheet dt { font-family: var(--mono); font-weight: 400; letter-spacing: .14em; }
+html[data-estilo~="estructura"] .eyebrow::before { content: ""; display: inline-block; width: 26px; height: 1px; background: currentColor; margin-right: 12px; vertical-align: middle; }
+/* cuadrícula de plano muy fina sobre los fondos claros */
+html[data-estilo~="estructura"] .section--light,
+html[data-estilo~="estructura"] .section--paper,
+html[data-estilo~="estructura"] .ph-text,
+html[data-estilo~="estructura"] .ph-split__text,
+html[data-estilo~="estructura"] .ph-quote,
+html[data-estilo~="estructura"] .contact-split__form {
+  background-image: linear-gradient(90deg, rgba(11, 31, 58, .07) 1px, transparent 1px);
+  background-size: calc(100% / 6) 100%;
+}
+html[data-estilo~="estructura"] .card { border: 1px solid rgba(11, 31, 58, .18); border-top: 2px solid var(--navy); }
+html[data-estilo~="estructura"] .project__meta { border-top: 1px solid rgba(11, 31, 58, .25); margin-top: 14px; }
+html[data-estilo~="estructura"] .project__meta span { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; }
+/* coordenadas en la portada */
+html[data-estilo~="estructura"] .video-hero::after {
+  content: "40.4168° N   ·   3.7038° W   ·   MADRID"; position: absolute; left: var(--pad-x); bottom: 30px; z-index: 2;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: rgba(255, 255, 255, .8); white-space: pre;
+}
+/* marca gigante al pie */
+html[data-estilo~="estructura"] .site-footer { overflow: hidden; }
+html[data-estilo~="estructura"] .site-footer::after {
+  content: "INSULA"; display: block; margin: 60px auto -0.18em; text-align: center;
+  font-family: var(--sans); font-weight: 300; font-size: 19vw; line-height: 1; letter-spacing: .12em; color: rgba(255, 255, 255, .1);
+}
+
+/* --- monolito (cielo degradado y columna doble) --- */
+html[data-estilo~="monolito"] .ph-navy,
+html[data-estilo~="monolito"] .contact-split__info,
+html[data-estilo~="monolito"] .section--navy,
+html[data-estilo~="monolito"] .cta-strip,
+html[data-estilo~="monolito"] .feature {
+  background: linear-gradient(180deg, #0b1f3a 0%, #133262 55%, #2a5594 100%);
+}
+html[data-estilo~="monolito"] .feature__img::after { background: linear-gradient(90deg, #0f2850 0%, rgba(15, 40, 80, .55) 38%, rgba(15, 40, 80, .05) 100%); }
+html[data-estilo~="monolito"] .ph-navy::after {
+  content: ""; right: 12%; bottom: 0; top: 18%; width: 90px; font-size: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .0), rgba(255, 255, 255, .16)) left / 34px 100% no-repeat,
+    linear-gradient(180deg, rgba(255, 255, 255, .0), rgba(255, 255, 255, .22)) right / 34px 100% no-repeat;
+  clip-path: polygon(0 6%, 38% 0, 38% 100%, 0 100%, 62% 100%, 62% 0, 100% 6%, 100% 100%, 0 100%);
+}
+html[data-estilo~="monolito"] .stats { background: linear-gradient(180deg, #0a1426 0%, #10264a 100%); }
+
+/* --- selector de estilos (solo en la versión de prueba) --- */
+.estilo-switch {
+  position: fixed; left: 18px; bottom: 18px; z-index: 400; display: flex; align-items: center; gap: 6px;
+  background: rgba(11, 31, 58, .92); color: #fff; padding: 8px 10px; font: 500 11px/1 var(--sans); letter-spacing: .08em;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .25); backdrop-filter: blur(6px);
+}
+.estilo-switch span { opacity: .7; margin-right: 4px; text-transform: uppercase; }
+.estilo-switch button {
+  font: inherit; color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, .35); padding: 7px 10px; cursor: pointer;
+}
+.estilo-switch button.on { background: #fff; color: var(--navy); }
