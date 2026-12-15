@@ -861,3 +861,6 @@ html[data-estilo] .site-header.scrolled .header-actions .btn-outline {
 html[data-estilo] .header-actions .btn-outline:hover,
 html[data-estilo] .drawer .btn-outline:hover { background: transparent; text-decoration: underline; text-underline-offset: 6px; }
 html[data-estilo] .site-header.scrolled .header-actions .btn-outline:hover { color: var(--navy); }
+
+/* Sin coordenadas en la portada */
+html[data-estilo] .video-hero::after { content: none; }
