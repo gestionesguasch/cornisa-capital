@@ -118,3 +118,26 @@
   const y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+// PRUEBA DE ESTILO: selector visible solo fuera de la web publicada (versión de prueba o archivo local).
+(function () {
+  const STYLES = { original: "", a: "grano tinte", b: "estructura", c: "grano tinte estructura monolito" };
+  const LABELS = [["original", "Actual"], ["a", "A · Atmósfera"], ["b", "B · Estructura"], ["c", "C · Todo"]];
+  if (location.hostname === "insulacapital.pages.dev") return;
+  let pick = new URLSearchParams(location.search).get("estilo");
+  try { pick = pick || localStorage.getItem("estilo"); } catch (e) {}
+  if (!(pick in STYLES)) pick = "c";
+  const apply = (k) => {
+    pick = k;
+    if (STYLES[k]) document.documentElement.dataset.estilo = STYLES[k];
+    else delete document.documentElement.dataset.estilo;
+    try { localStorage.setItem("estilo", k); } catch (e) {}
+    box.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.k === k));
+  };
+  const box = document.createElement("div");
+  box.className = "estilo-switch";
+  box.innerHTML = "<span>Estilo</span>" + LABELS.map(([k, l]) => `<button type="button" data-k="${k}">${l}</button>`).join("");
+  box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) apply(b.dataset.k); });
+  document.body.appendChild(box);
+  apply(pick);
+})();
