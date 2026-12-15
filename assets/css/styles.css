@@ -751,3 +751,84 @@ html[data-estilo~="monolito"] .stats { background: linear-gradient(180deg, #0a14
   font: inherit; color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, .35); padding: 7px 10px; cursor: pointer;
 }
 .estilo-switch button.on { background: #fff; color: var(--navy); }
+
+/* =========================================================
+   MODO BRUTALISTA (data-estilo~="brutal")
+   Hormigón, fotografía en blanco y negro, titulares en grotesca,
+   juntas de encofrado y huecos de latiguillo (como los muros de Tadao Ando).
+   ========================================================= */
+html[data-estilo~="brutal"] {
+  --navy: #1b2027;        /* gris carbón con un punto azul */
+  --navy-2: #262c35;
+  --navy-3: #343c48;
+  --paper: #e7e6e2;       /* hormigón claro */
+  --accent: #d5d3ce;
+  --accent-dark: #b9b6af;
+  --slate: #5e6166;
+  --mist: #c2c4c7;
+  --ink: #17191c;
+}
+/* Titulares: grotesca geométrica, mayúsculas, sin cursivas */
+html[data-estilo~="brutal"] .display,
+html[data-estilo~="brutal"] .section-title,
+html[data-estilo~="brutal"] .split__num,
+html[data-estilo~="brutal"] .stat-num,
+html[data-estilo~="brutal"] .card h3,
+html[data-estilo~="brutal"] .drawer nav a,
+html[data-estilo~="brutal"] .ph-navy__facts span,
+html[data-estilo~="brutal"] .steps li::before,
+html[data-estilo~="brutal"] .specs dd {
+  font-family: var(--sans); font-weight: 500; letter-spacing: -.01em;
+}
+html[data-estilo~="brutal"] .display { line-height: .92; letter-spacing: -.02em; }
+html[data-estilo~="brutal"] .display em,
+html[data-estilo~="brutal"] .section-title em { font-style: normal; font-weight: 300; }
+html[data-estilo~="brutal"] .ph-quote__text { font-family: var(--sans); font-style: normal; font-weight: 300; font-size: clamp(17px, 1.4vw, 21px); }
+html[data-estilo~="brutal"] .card h3 { font-size: 21px; text-transform: uppercase; letter-spacing: .02em; }
+html[data-estilo~="brutal"] .drawer nav a { font-size: 24px; text-transform: uppercase; }
+html[data-estilo~="brutal"] .split__num { font-weight: 300; font-size: 72px; color: var(--accent-dark); }
+
+/* Fotografía casi en blanco y negro (como el libro); recupera algo de color al pasar el ratón */
+html[data-estilo~="brutal"] .kb__shot,
+html[data-estilo~="brutal"] .bg,
+html[data-estilo~="brutal"] .feature__img,
+html[data-estilo~="brutal"] figure img,
+html[data-estilo~="brutal"] .project__img img { filter: grayscale(.85) contrast(1.1) brightness(1.02); transition: filter .8s ease, transform 1.2s var(--ease); }
+html[data-estilo~="brutal"] .project:hover .project__img img,
+html[data-estilo~="brutal"] .carousel__item:hover img,
+html[data-estilo~="brutal"] .split:hover .split__media img { filter: grayscale(.15) contrast(1.05); }
+html[data-estilo~="brutal"] .video-hero__overlay { background: linear-gradient(180deg, rgba(15, 17, 20, .55) 0%, rgba(15, 17, 20, .08) 30%, rgba(15, 17, 20, .05) 60%, rgba(15, 17, 20, .4) 100%); }
+html[data-estilo~="brutal"] .shade, html[data-estilo~="brutal"] .band .shade { background: rgba(20, 22, 26, .5); }
+html[data-estilo~="brutal"] .feature__img::after { background: linear-gradient(90deg, var(--navy) 0%, rgba(27, 32, 39, .6) 38%, rgba(27, 32, 39, .05) 100%); }
+html[data-estilo~="brutal"] .feature--deep { background: #22272f; }
+html[data-estilo~="brutal"] .feature--deep .feature__img::after { background: linear-gradient(90deg, #22272f 0%, rgba(34, 39, 47, .6) 38%, rgba(34, 39, 47, .05) 100%); }
+html[data-estilo~="brutal"] .home-projects, html[data-estilo~="brutal"] .stats { background: #121417; }
+
+/* Muro de hormigón: juntas de encofrado + huecos de latiguillo */
+html[data-estilo~="brutal"] .section--light,
+html[data-estilo~="brutal"] .ph-text,
+html[data-estilo~="brutal"] .ph-split__text,
+html[data-estilo~="brutal"] .ph-quote,
+html[data-estilo~="brutal"] .contact-split__form {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle, rgba(23, 25, 28, .16) 2.2px, rgba(23, 25, 28, .05) 3px, transparent 3.6px),
+    linear-gradient(rgba(23, 25, 28, .07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 25, 28, .07) 1px, transparent 1px);
+  background-size: 180px 90px, 100% 180px, 360px 100%;
+  background-position: 90px 45px, 0 0, 0 0;
+}
+html[data-estilo~="brutal"] .section--paper { background-color: #dedcd7; }
+
+/* Bloques oscuros como hormigón en sombra */
+html[data-estilo~="brutal"] .ph-navy::after { content: none; }
+html[data-estilo~="brutal"] .ph-navy,
+html[data-estilo~="brutal"] .section--navy,
+html[data-estilo~="brutal"] .contact-split__info,
+html[data-estilo~="brutal"] .cta-strip { background-color: var(--navy); }
+html[data-estilo~="brutal"] .cta-strip { background-color: #2b3038; }
+
+/* Botones y tarjetas: cantos vivos */
+html[data-estilo~="brutal"] .btn-accent { background: #f1f0ec; }
+html[data-estilo~="brutal"] .card { background: #f1f0ec; border: 1px solid rgba(23, 25, 28, .2); border-top: 3px solid var(--navy); }
+html[data-estilo~="brutal"] .member__photo { background: linear-gradient(160deg, #d9d7d2, #bfbcb5); font-family: var(--sans); font-weight: 300; }
